@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-11-28 03:39",
+  "last_updated": "2026-12-01 07:38",
   "recent_days": 90,
   "stocks": [
     {
       "stock_id": "1303",
       "stock_name": "南亞",
-      "close": 244.0,
+      "close": 259.0,
       "max_target": 415.0,
       "max_target_date": "20261013",
       "max_target_broker": "摩根大通證券",
@@ -17,7 +17,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "南亞未來成長動能主要來自電子材料高階產品比重持續提升，受惠於AI伺服器、ASIC、高效運算與高階網通需求擴張，帶動產能利用率與售價同步上升；其中高階產品預期放量，有助營收與獲利持續成長。惟EG後續利差可能因中國貨源到港而縮減，聚酯需求也較弱，整體表現仍將視電子材料比重提升速度而定。",
       "median_target": 350.0,
-      "potential_return": 43.44,
+      "potential_return": 35.14,
       "entries": [
         {
           "date": "20261124",
@@ -343,14 +343,14 @@
       "recent_count": 21,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2812
+      "percent_b": 0.4345
     },
     {
       "stock_id": "1319",
       "stock_name": "東陽",
-      "close": 67.5,
+      "close": 67.0,
       "max_target": 105.0,
       "max_target_date": "20261027",
       "max_target_broker": "統一證券",
@@ -362,7 +362,7 @@
       "latest_target_rating": "TRADING BUY",
       "latest_target_summary": "短期營運受運輸因素干擾，10月營收因缺櫃、艙位吃緊與運費高漲而低於預期，但訂單能見度仍佳、滿手訂單，後續若物流緩解，出貨可望回升。2026年營運預估較平穩，AM受關稅不確定性影響、OEM受中國市場內捲拖累；2027年隨台美關稅影響淡化，AM與OEM有望同步轉強，營運重回成長。",
       "median_target": 100.0,
-      "potential_return": 48.15,
+      "potential_return": 49.25,
       "entries": [
         {
           "date": "20261110",
@@ -744,14 +744,14 @@
       "recent_count": 7,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2418
+      "percent_b": 0.2371
     },
     {
       "stock_id": "1513",
       "stock_name": "中興電",
-      "close": 138.0,
+      "close": 144.0,
       "max_target": 180.0,
       "max_target_date": "20261112",
       "max_target_broker": "富邦證券",
@@ -763,7 +763,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "中興電在手訂單逾430億元、能見度延伸至2031年，受台電強韌電網、AI資料中心、半導體擴廠與海外GIS需求帶動，後續營運動能可望延續。4Q26隨台電持續釋單與加速提貨、成品存貨消化，有助營收認列；加上毛利率維持高檔、擴產與策略投資逐步發酵，2026至2027年獲利與EPS預期續增。",
       "median_target": 180.0,
-      "potential_return": 30.43,
+      "potential_return": 25.0,
       "entries": [
         {
           "date": "20261112",
@@ -969,14 +969,14 @@
       "recent_count": 2,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2581
+      "percent_b": 0.5197
     },
     {
       "stock_id": "1514",
       "stock_name": "亞力",
-      "close": 75.4,
+      "close": 81.7,
       "max_target": 136.0,
       "max_target_date": "20261013",
       "max_target_broker": "永豐金",
@@ -988,7 +988,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "亞力中期成長動能仍以半導體、AI資料中心、台電電廠轉天然氣與開關汰換為主，且儲能、微電網與軌道專案也提供後續題材。2026年營運預估續增，2027年在台電相關交貨加速及新商機發酵下，營收與獲利可望再提升；惟半導體與AIDC放緩疑慮仍需留意。",
       "median_target": 98.0,
-      "potential_return": 29.97,
+      "potential_return": 19.95,
       "entries": [
         {
           "date": "20261123",
@@ -1130,14 +1130,14 @@
       "recent_count": 4,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2538
+      "percent_b": 0.4982
     },
     {
       "stock_id": "1519",
       "stock_name": "華城",
-      "close": 476.0,
+      "close": 532.0,
       "max_target": 1000.0,
       "max_target_date": "20261102",
       "max_target_broker": "瑞銀證券",
@@ -1149,7 +1149,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "華城短期仍受美國內陸運輸瓶頸與交貨遞延影響，營收認列可能受壓，但關稅返還、AIDC訂單動能與電網升級需求可支撐獲利。隨年底後運輸調度改善、遞延訂單出貨恢復，加上觀音3B廠與台中廠擴產逐步開出，2027年起營運有望重回成長軌道，2027-2028年可望進入擴產效益與訂單交付高峰。",
       "median_target": 838.75,
-      "potential_return": 76.21,
+      "potential_return": 57.66,
       "entries": [
         {
           "date": "20261111",
@@ -1435,14 +1435,14 @@
       "recent_count": 4,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3941
+      "percent_b": 0.8136
     },
     {
       "stock_id": "1717",
       "stock_name": "長興",
-      "close": 53.2,
+      "close": 54.8,
       "max_target": 90.0,
       "max_target_date": "20261012",
       "max_target_broker": "國泰",
@@ -1454,7 +1454,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "長興 2026 至 2027 年獲利與 EPS 皆預期持續成長，主要動能來自合成樹脂報價因油價有撐而維持高檔、半導體材料穩定放量，且有機會切入更多先進封裝平台，帶動產品組合與評價提升；長廣則受產能逐步開出及設備認列高峰挹注，將進一步推升營運表現。",
       "median_target": 90.0,
-      "potential_return": 69.17,
+      "potential_return": 64.23,
       "entries": [
         {
           "date": "20261012",
@@ -1532,9 +1532,9 @@
       "recent_count": 1,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2179
+      "percent_b": 0.313
     },
     {
       "stock_id": "1815",
@@ -1596,7 +1596,7 @@
     {
       "stock_id": "2002",
       "stock_name": "中鋼",
-      "close": 17.35,
+      "close": 18.45,
       "max_target": 23.0,
       "max_target_date": "20261106",
       "max_target_broker": "富邦證券",
@@ -1608,7 +1608,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "中鋼短期獲利先受 3Q26 售價下滑與成本增加壓抑，但 4Q26 盤價調漲、成本壓力緩解，加上業外收入挹注，獲利可望明顯回升。2027 年鋼市預期溫和改善，主因 AI 基礎建設、科技廠房與機械設備投資帶動需求；但中國內需偏弱、歐洲製造業復甦不明顯，外銷獲利改善仍需觀察產品與區域組合。",
       "median_target": 22.0,
-      "potential_return": 26.8,
+      "potential_return": 19.24,
       "entries": [
         {
           "date": "20261106",
@@ -1862,14 +1862,14 @@
       "recent_count": 8,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1701
+      "percent_b": 0.5434
     },
     {
       "stock_id": "2049",
       "stock_name": "上銀",
-      "close": 276.5,
+      "close": 301.0,
       "max_target": 484.0,
       "max_target_date": "20261111",
       "max_target_broker": "瑞銀證券",
@@ -1881,7 +1881,7 @@
       "latest_target_rating": "中立",
       "latest_target_summary": "上銀短期受惠工具機景氣、AI與半導體需求，3Q26與10月營收續創高，4Q26亦可望淡季不淡；但景氣循環已走到高點，10月日本工具機訂單年增明顯放緩，顯示反轉訊號浮現。2026年獲利仍有大幅成長，惟2027年基期墊高、漲價空間不足，營收與毛利率提升幅度恐放緩，股價也可能提前反應循環轉折。",
       "median_target": 410.0,
-      "potential_return": 48.28,
+      "potential_return": 36.21,
       "entries": [
         {
           "date": "20261113",
@@ -2559,14 +2559,14 @@
       "recent_count": 28,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3072
+      "percent_b": 0.6266
     },
     {
       "stock_id": "2059",
       "stock_name": "川湖",
-      "close": 7155.0,
+      "close": 7605.0,
       "max_target": 14000.0,
       "max_target_date": "20261112",
       "max_target_broker": "瑞銀證券",
@@ -2578,7 +2578,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "川湖未來成長主要來自AI新平台放量、GPU與CSP自研ASIC需求，以及導軌規格升級帶動ASP提升。短期雖受高基期、平台世代交替與零組件缺料影響，通用型伺服器出貨可能波動，但新平台逐步量產、產能於新廠區開始貢獻後，營收有望回升，2027年營運展望仍偏正向。",
       "median_target": 12988.0,
-      "potential_return": 81.52,
+      "potential_return": 70.78,
       "entries": [
         {
           "date": "20261127",
@@ -3224,14 +3224,14 @@
       "recent_count": 11,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3774
+      "percent_b": 0.4894
     },
     {
       "stock_id": "2301",
       "stock_name": "光寶科",
-      "close": 198.5,
+      "close": 210.5,
       "max_target": 400.0,
       "max_target_date": "20261030",
       "max_target_broker": "瑞銀證券",
@@ -3243,7 +3243,7 @@
       "latest_target_rating": "Equal-weight",
       "latest_target_summary": "未來幾季營收可望延續成長，主因雲端業務動能強勁，且AI叢集帶動電源相關產品需求。2027年雲端業務仍偏正向，包含PSU、BBU與部分HVDC電源機架；另有800VDC電源機架自2027年第三季起出貨的規劃。公司也將擴充台灣、越南與美國產能，以提高非中國產能比重，支撐後續成長。",
       "median_target": 289.0,
-      "potential_return": 45.59,
+      "potential_return": 37.29,
       "entries": [
         {
           "date": "20261119",
@@ -3769,14 +3769,14 @@
       "recent_count": 22,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2512
+      "percent_b": 0.4305
     },
     {
       "stock_id": "2303",
       "stock_name": "聯電",
-      "close": 88.8,
+      "close": 91.6,
       "max_target": 200.0,
       "max_target_date": "20261028",
       "max_target_broker": "瑞銀證券",
@@ -3788,7 +3788,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "聯電未來展望偏正向，主因先進特殊製程需求擴散、AI帶動連接、電源與記憶體整合需求升溫，加上產能利用率接近滿載，帶動議價能力回升。營運重心將由今年的量增轉向2027年的價值導向，並受惠於產品組合改善與價格調漲。雖然近期股價回落，但整體基本面仍維持穩健。",
       "median_target": 161.0,
-      "potential_return": 81.31,
+      "potential_return": 75.76,
       "entries": [
         {
           "date": "20261030",
@@ -4442,14 +4442,14 @@
       "recent_count": 21,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1947
+      "percent_b": 0.2975
     },
     {
       "stock_id": "2308",
       "stock_name": "台達電",
-      "close": 1120.0,
+      "close": 1165.0,
       "max_target": 4120.0,
       "max_target_date": "20261102",
       "max_target_broker": "高盛證券",
@@ -4461,7 +4461,7 @@
       "latest_target_rating": "Overweight",
       "latest_target_summary": "短期受零組件供給仍偏緊影響，但預期未來幾季可取得更大出貨量，帶動接單與交貨改善，4Q26營收可望呈現雙位數季增，1Q27也可能優於季節性。中期來看，HVDC出貨雖已啟動但貢獻有限；若GPU平台後續採用80VDC方案，2028年預估可能帶來上修空間。更長期則有燃料電池業務與電力供應布局，為成長增加動能。",
       "median_target": 2200.0,
-      "potential_return": 96.43,
+      "potential_return": 88.84,
       "entries": [
         {
           "date": "20261119",
@@ -5627,27 +5627,35 @@
       "recent_count": 35,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3895
+      "percent_b": 0.5086
     },
     {
       "stock_id": "2313",
       "stock_name": "華通",
-      "close": 168.0,
+      "close": 202.5,
       "max_target": 338.0,
       "max_target_date": "20261105",
       "max_target_broker": "野村證券",
       "max_target_rating": "Buy",
       "max_target_summary": "華通短中期動能主要來自衛星與光學模組兩大新業務。衛星方面，客戶對星鏈與新世代衛星部署節奏更樂觀，預期2027至2028年衛星相關營收加速。光學模組雖因認證延遲與材料短缺而起步較慢，但中長期仍受新標準導入帶動。整體而言，營運與獲利預估維持成長，後續仍需觀察衛星發射進度、800G+滲透與消費性需求。",
-      "latest_target": 286.0,
-      "latest_target_date": "20261119",
-      "latest_target_broker": "凱基證券",
-      "latest_target_rating": "增加持股",
-      "latest_target_summary": "華通未來成長主要來自光模塊PCB放量與衛星業務持續拉貨，預期4Q26起毛利率將開始擴張。雖手機與PC新品備貨帶來短期營收動能，但AI基礎建設放緩疑慮與上游料件缺口，可能使拉貨速度受影響；整體仍看好2027年後營收與獲利維持高速成長。",
+      "latest_target": 240.0,
+      "latest_target_date": "20261130",
+      "latest_target_broker": "統一證券",
+      "latest_target_rating": "買進",
+      "latest_target_summary": "華通短期因光模組出貨遞延與衛星世代切換，3Q26 獲利低於預期，但中長期成長動能仍明確。後續若光模組缺料緩解、1.6T 光模組加速放量，加上 V3 與 D2C 衛星在 2027 年接續放量，資料中心與衛星業務占比可望明顯提升，帶動產品組合升級與營運成長。",
       "median_target": 286.0,
-      "potential_return": 70.24,
+      "potential_return": 41.23,
       "entries": [
+        {
+          "date": "20261130",
+          "broker": "統一證券",
+          "rating": "買進",
+          "target": 240.0,
+          "close": 202.5,
+          "summary": "華通短期因光模組出貨遞延與衛星世代切換，3Q26 獲利低於預期，但中長期成長動能仍明確。後續若光模組缺料緩解、1.6T 光模組加速放量，加上 V3 與 D2C 衛星在 2027 年接續放量，資料中心與衛星業務占比可望明顯提升，帶動產品組合升級與營運成長。"
+        },
         {
           "date": "20261119",
           "broker": "凱基證券",
@@ -5969,17 +5977,17 @@
           "summary": "華通目前專注於產品組合優化，尤其是在 Aerospace 和 Data Center 相關板材的量產及潛在增長動能方面。產能擴充及衛星相關新市場的需求帶動下，公司營收及獲利均有望穩健增長。基於目前業務重點的調整及未來展望，華通的成長前景正面。"
         }
       ],
-      "recent_count": 8,
+      "recent_count": 9,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2942
+      "percent_b": 0.8189
     },
     {
       "stock_id": "2317",
       "stock_name": "鴻海",
-      "close": 216.5,
+      "close": 227.5,
       "max_target": 400.0,
       "max_target_date": "20261112",
       "max_target_broker": "花旗美邦證券",
@@ -5991,7 +5999,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "展望2027年，Vera Rubin將接力成為主要成長引擎，AI伺服器需求仍維持強勁，AI機櫃出貨可望維持高雙位數成長。4Q26受新平台出貨帶動，營收與獲利續增，但毛利率與營益率短期恐受稀釋。整體訂單未見下修，AI投資趨勢仍偏正向，2027年營收與EPS續看成長。",
       "median_target": 327.5,
-      "potential_return": 51.27,
+      "potential_return": 43.96,
       "entries": [
         {
           "date": "20261124",
@@ -6083,14 +6091,6 @@
         },
         {
           "date": "20261113",
-          "broker": "國票",
-          "rating": "買進",
-          "target": 290.0,
-          "close": 241.0,
-          "summary": "鴻海3Q26營收與獲利創單季新高，主因AI伺服器需求強勁與iPhone新機旺季；4Q26在AI伺服器新平台出貨、ICT傳統旺季與消費智能新品帶動下，營運可望續強。展望2027年，AI機櫃出貨維持高雙位數成長，公司掌握Tier 1 CSP訂單並可望吸引更多Neo-cloud客戶加入，垂直整合與高自製率有助市占與獲利維持。"
-        },
-        {
-          "date": "20261113",
           "broker": "統一證券",
           "rating": "買進",
           "target": 300.0,
@@ -6176,6 +6176,14 @@
           "target": 310.0,
           "close": 241.0,
           "summary": "未來成長主軸為雲端產品，AI 機櫃、ASIC 與高單價 AI 產品持續放量，帶動雲端營收擴大與營運槓桿浮現。4Q26 估雲端營收再創高，27 年營收年增逾三成，營益率可望維持高檔，獲利續創新高。"
+        },
+        {
+          "date": "20261113",
+          "broker": "國票",
+          "rating": "買進",
+          "target": 290.0,
+          "close": 241.0,
+          "summary": "鴻海3Q26營收與獲利創單季新高，主因AI伺服器需求強勁與iPhone新機旺季；4Q26在AI伺服器新平台出貨、ICT傳統旺季與消費智能新品帶動下，營運可望續強。展望2027年，AI機櫃出貨維持高雙位數成長，公司掌握Tier 1 CSP訂單並可望吸引更多Neo-cloud客戶加入，垂直整合與高自製率有助市占與獲利維持。"
         },
         {
           "date": "20261112",
@@ -6363,19 +6371,19 @@
         },
         {
           "date": "20260813",
-          "broker": "國泰",
-          "rating": "買進",
-          "target": 330.0,
-          "close": 262.0,
-          "summary": "鴻海未來成長主軸仍在AI伺服器與雲端網路業務，2Q26雲端營收占比已突破五成，且AI機櫃、GPU與ASIC出貨持續放大，帶動營運與獲利創高。3Q26在雲端營收續強、CPO交換器開始出貨及高階消費新品挹注下，營收與EPS可望再升。2027年若主權與neocloud客戶加入，雲端占比有望進一步拉高，整體獲利再創高峰。"
-        },
-        {
-          "date": "20260813",
           "broker": "國票",
           "rating": "買進",
           "target": 340.0,
           "close": 262.0,
           "summary": "鴻海2Q26獲利創同期新高，AI帶動雲端網路產品占比提升至51%。3Q26在AI伺服器持續高速成長、消費智能產品進入旺季帶動下，營收與獲利可望季增、年增。全年來看，AI伺服器機櫃出貨倍數成長、800G以上交換機成長倍增，且AI伺服器市占率目標提升至50%，加上美國與墨西哥產能布局擴大，成長動能續強。"
+        },
+        {
+          "date": "20260813",
+          "broker": "國泰",
+          "rating": "買進",
+          "target": 330.0,
+          "close": 262.0,
+          "summary": "鴻海未來成長主軸仍在AI伺服器與雲端網路業務，2Q26雲端營收占比已突破五成，且AI機櫃、GPU與ASIC出貨持續放大，帶動營運與獲利創高。3Q26在雲端營收續強、CPO交換器開始出貨及高階消費新品挹注下，營收與EPS可望再升。2027年若主權與neocloud客戶加入，雲端占比有望進一步拉高，整體獲利再創高峰。"
         },
         {
           "date": "20260813",
@@ -6571,19 +6579,19 @@
         },
         {
           "date": "20260515",
-          "broker": "國票",
-          "rating": "買進",
-          "target": 280.0,
-          "close": 248.5,
-          "summary": "鴻海於2026年的發展看好，特別在AI伺服器市場中的表現。公司預期伺服器、交換機的AI需求將逐步擴大，並透過擴展其AI伺服器供應鏈及提升產品能力來促成獲利創高。此外，在全球布局的支持下，鴻海的市場占比及產品品質具有競爭力，未來展望樂觀。"
-        },
-        {
-          "date": "20260515",
           "broker": "國泰",
           "rating": "買進",
           "target": 295.0,
           "close": 248.5,
           "summary": "鴻海在AI伺服器及高效能運算相關的業務持續增長，並在高端產品毛利率上表現良好，預期其雲端業務佔比將顯著提升。在全球市場需求的持續推動下，公司2026年的營收成長預計達23%，並已針對營收組合進行調整以增強財務性能。"
+        },
+        {
+          "date": "20260515",
+          "broker": "國票",
+          "rating": "買進",
+          "target": 280.0,
+          "close": 248.5,
+          "summary": "鴻海於2026年的發展看好，特別在AI伺服器市場中的表現。公司預期伺服器、交換機的AI需求將逐步擴大，並透過擴展其AI伺服器供應鏈及提升產品能力來促成獲利創高。此外，在全球布局的支持下，鴻海的市場占比及產品品質具有競爭力，未來展望樂觀。"
         },
         {
           "date": "20260515",
@@ -6723,6 +6731,14 @@
         },
         {
           "date": "20260317",
+          "broker": "統一證券",
+          "rating": "買進",
+          "target": 285.0,
+          "close": 212.0,
+          "summary": "鴻海於2026年的市場與業績受到AI伺服器需求成長、零組件自製率提升以及營利能力的支撐。儘管短期內存在消費性淡季和伺服器交易模式改變的挑戰，公司仍廣泛擴展其客戶組合並關注於具高成長性的領域。該年的預期營收略微調降為10.7兆元，並將背景的稅率提升預測影響到EPS的預測從18.2元調整至17.84元。"
+        },
+        {
+          "date": "20260317",
           "broker": "國票",
           "rating": "買進",
           "target": 250.0,
@@ -6762,14 +6778,6 @@
           "summary": "鴻海的 AI 伺服器增產計畫將推動未來營收增長。公司預期 FY26 AI 架子的出貨量將翻倍，並且隨著伺服器技術的提升和全球合作伙伴擴展，電動車在下半年也將成為公司新的增長點。"
         },
         {
-          "date": "20260317",
-          "broker": "統一證券",
-          "rating": "買進",
-          "target": 285.0,
-          "close": 212.0,
-          "summary": "鴻海於2026年的市場與業績受到AI伺服器需求成長、零組件自製率提升以及營利能力的支撐。儘管短期內存在消費性淡季和伺服器交易模式改變的挑戰，公司仍廣泛擴展其客戶組合並關注於具高成長性的領域。該年的預期營收略微調降為10.7兆元，並將背景的稅率提升預測影響到EPS的預測從18.2元調整至17.84元。"
-        },
-        {
           "date": "20260316",
           "broker": "摩根士丹利證券",
           "rating": "Overweight",
@@ -6779,19 +6787,19 @@
         },
         {
           "date": "20260316",
-          "broker": "高盛證券",
-          "rating": "Buy",
-          "target": 400.0,
-          "close": 216.5,
-          "summary": "鴻海在2026年度透過AI伺服器、高端消費性電子及電動車委外製造的持續成長，展現了穩定的運營效率及全球生產布局能力。企業展望顯示該公司有望利用自身的垂直整合優勢，促進長期訂單及市場份額的穩定性。"
-        },
-        {
-          "date": "20260316",
           "broker": "花旗美邦證券",
           "rating": "Buy",
           "target": 320.0,
           "close": 216.5,
           "summary": "鴻海科技在其雲端業務中保持強勢動能，消費電子產品的需求亦顯堅挺。公司管理層對AI相關需求的增長趨勢抱持樂觀看法，並預期其高端智能手機的銷售表現良好。未來公司將通過技術創新和全球化擴展提高運營效率並提升利潤。"
+        },
+        {
+          "date": "20260316",
+          "broker": "高盛證券",
+          "rating": "Buy",
+          "target": 400.0,
+          "close": 216.5,
+          "summary": "鴻海在2026年度透過AI伺服器、高端消費性電子及電動車委外製造的持續成長，展現了穩定的運營效率及全球生產布局能力。企業展望顯示該公司有望利用自身的垂直整合優勢，促進長期訂單及市場份額的穩定性。"
         },
         {
           "date": "20260316",
@@ -6936,51 +6944,19 @@
           "target": 320.0,
           "close": 234.5,
           "summary": "鴻海精密在2026年的營運展望依然強健，主要受惠於AI伺服器需求的持續增長，以及全面佈局垂直整合產業鏈的能力。未來數季，公司憑藉其在物流管理和行業領導地位，有望捕捉到多樣化平台的AI產品機會，進一步推動營收及利潤增長。管理層預測2026年度營收可能保持強勁增長，具備長期增長潛力。"
-        },
-        {
-          "date": "20251205",
-          "broker": "高盛證券",
-          "rating": "Buy",
-          "target": 400.0,
-          "close": 231.0,
-          "summary": "未來展望中，隨著AI伺服器市場持續擴大，市場占有率的增加將成為公司增長的驅動力。預計2026年即將推出的智慧型手機設計變革，也將對於公司成長帶來正面影響。此外，消費電子產品的市場季節性變遷預計會在年末造成收入減少，但AI伺服器的增加以及新智慧型手機設計的引入將提供支持。總而言之，未來的成長將仰賴於多角化業務和新技術的引進。"
-        },
-        {
-          "date": "20251205",
-          "broker": "高盛證券",
-          "rating": "Buy",
-          "target": 400.0,
-          "close": 231.0,
-          "summary": "未來展望中，隨著AI伺服器市場持續擴大，市場占有率的增加將成為公司增長的驅動力。預計2026年即將推出的智慧型手機設計變革，也將對於公司成長帶來正面影響。此外，消費電子產品的市場季節性變遷預計會在年末造成收入減少，但AI伺服器的增加以及新智慧型手機設計的引入將提供支持。總而言之，未來的成長將仰賴於多角化業務和新技術的引進。"
-        },
-        {
-          "date": "20251205",
-          "broker": "摩根士丹利證券",
-          "rating": "Overweight",
-          "target": 317.0,
-          "close": 231.0,
-          "summary": "台灣科技硬體企業在2025年第四季度的營運展望持續樂觀，儘管11月的營收較上月略降，但較去年同期增長26％顯示出強勁的市場需求。特別是AI伺服器機架和iPhone的持續增長預期，維持了公司對未來成長的信心。即將到來的季度預計將看到AI伺服器出貨量環比增長超過30%，這將有效抵消消費電子產品的去庫存壓力。隨著伺服器和高端電子消費品的雙引擎推動，公司管理層對於2026年預期持樂觀態度。"
-        },
-        {
-          "date": "20251205",
-          "broker": "摩根士丹利證券",
-          "rating": "Overweight",
-          "target": 317.0,
-          "close": 231.0,
-          "summary": "台灣科技硬體企業在2025年第四季度的營運展望持續樂觀，儘管11月的營收較上月略降，但較去年同期增長26％顯示出強勁的市場需求。特別是AI伺服器機架和iPhone的持續增長預期，維持了公司對未來成長的信心。即將到來的季度預計將看到AI伺服器出貨量環比增長超過30%，這將有效抵消消費電子產品的去庫存壓力。隨著伺服器和高端電子消費品的雙引擎推動，公司管理層對於2026年預期持樂觀態度。"
         }
       ],
       "recent_count": 40,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2262
+      "percent_b": 0.4454
     },
     {
       "stock_id": "2327",
       "stock_name": "國巨*",
-      "close": 339.5,
+      "close": 373.0,
       "max_target": 1150.0,
       "max_target_date": "20261029",
       "max_target_broker": "野村證券",
@@ -6992,7 +6968,7 @@
       "latest_target_rating": "Trading Buy",
       "latest_target_summary": "國巨3Q26營運明顯走強，主要受AI伺服器需求帶動，產品組合優化與高毛利產品占比提升使獲利大幅改善。展望4Q26，營收與毛利率可望小幅續增；2027年整體仍維持正向，但800V遞延與AI不確定性升高，評價面可能承受壓力。",
       "median_target": 812.0,
-      "potential_return": 139.18,
+      "potential_return": 117.69,
       "entries": [
         {
           "date": "20261123",
@@ -7798,14 +7774,14 @@
       "recent_count": 20,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2627
+      "percent_b": 0.4153
     },
     {
       "stock_id": "2330",
       "stock_name": "台積電",
-      "close": 2145.0,
+      "close": 2280.0,
       "max_target": 4000.0,
       "max_target_date": "20261030",
       "max_target_broker": "花旗美邦證券",
@@ -7816,8 +7792,8 @@
       "latest_target_broker": "美林證券",
       "latest_target_rating": "BUY",
       "latest_target_summary": "未來成長動能主要來自AI、HPC與IoT帶動的先進製程需求，以及美國前端產能擴張計畫推進。若德州新廠落地，將可在2奈米及以下節點增加產能，並受惠於稅賦優惠，提升中長期成長與技術領先優勢。短期雖有全球終端需求放緩與關稅等不確定性，但整體仍維持偏正向展望。",
-      "median_target": 3260.0,
-      "potential_return": 51.98,
+      "median_target": 3280.0,
+      "potential_return": 43.86,
       "entries": [
         {
           "date": "20261126",
@@ -9252,17 +9228,17 @@
           "summary": "目前對於中國在AI GPU代工領域的機會，預期對公司的未來發展會有積極意義，但具體的成效需視美中政策的改變而定。公司的管理層對於未來五年的成長充滿信心，並不考慮對中國市場的限制。若能更好地服務中國AI需求，預計還會有增長空間。供應鏈的檢查顯示，在台灣的AI半導體供應鏈中仍在生產的芯片，可以滿足中國本地較低效能的AI推理芯片需求，使其市場需求穩固。未來的展望仍受中美政策影響，因此需靜觀其變。"
         }
       ],
-      "recent_count": 53,
+      "recent_count": 52,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2596
+      "percent_b": 0.6147
     },
     {
       "stock_id": "2337",
       "stock_name": "旺宏",
-      "close": 65.2,
+      "close": 70.1,
       "max_target": 155.0,
       "max_target_date": "20261016",
       "max_target_broker": "凱基證券",
@@ -9274,7 +9250,7 @@
       "latest_target_rating": "增加持股",
       "latest_target_summary": "旺宏短期受惠NOR與NAND需求續強、平均售價上漲與供應偏緊，3Q26獲利明顯改善，4Q26仍可望維持高毛利。中長期成長重點轉向eMMC與NAND產能擴充，3D NAND營收貢獻預期於2027年顯著增加；NOR則聚焦高容量與差異化應用，若資料中心、車用、醫療與太空通訊需求延續，營運動能可望獲支撐。",
       "median_target": 132.5,
-      "potential_return": 103.22,
+      "potential_return": 89.02,
       "entries": [
         {
           "date": "20261028",
@@ -9536,14 +9512,14 @@
       "recent_count": 4,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2105
+      "percent_b": 0.3378
     },
     {
       "stock_id": "2344",
       "stock_name": "華邦電",
-      "close": 103.5,
+      "close": 114.0,
       "max_target": 260.0,
       "max_target_date": "20261104",
       "max_target_broker": "兆豐",
@@ -9555,7 +9531,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "華邦電短期受惠於DDR4/LPDDR4與高容量NOR報價走升，4Q26雖因消費性需求轉弱而動能放緩，但AI伺服器、Edge AI、車用與基礎架構需求仍強，價格趨勢維持向上。中長期則受DRAM供給偏緊、2D NAND市場退出帶動份額提升，以及CUBE與Si-Cap新動能挹注，2027年成長動能可望延續。",
       "median_target": 205.0,
-      "potential_return": 98.07,
+      "potential_return": 79.82,
       "entries": [
         {
           "date": "20261105",
@@ -10081,9 +10057,9 @@
       "recent_count": 9,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2508
+      "percent_b": 0.3875
     },
     {
       "stock_id": "2345",
@@ -10094,14 +10070,62 @@
       "max_target_broker": "摩根大通證券",
       "max_target_rating": "Overweight",
       "max_target_summary": "未來展望偏正向，主因是資料中心交換器升級循環加速、AI需求持續，以及液冷AWS T3模組與1.6T交換器帶來雙重成長動能。短期雖受AWS T3轉換與記憶體成本上升影響，2026年獲利預估略下修，但隨委託代工採用擴大、毛利與現金流壓力改善，2027年有望再加速成長。",
-      "latest_target": 2290.0,
-      "latest_target_date": "20261116",
-      "latest_target_broker": "富邦證券",
+      "latest_target": 2260.0,
+      "latest_target_date": "20261130",
+      "latest_target_broker": "永豐金",
       "latest_target_rating": "買進",
-      "latest_target_summary": "智邦3Q26獲利低於預期，主因零組件成本上升與產品組合較差壓抑毛利率；但4Q26在AWS Trainium 3 AI card、另一大型CSP交換器出貨增加帶動下，營收可望再創高，且部分高成本零組件改為客供料，有助毛利率回升。中長期則受惠AI推論與雲端資本支出擴張，並透過技術延伸至OCS與CPO交換器維持成長動能。",
-      "median_target": 3200.0,
-      "potential_return": 97.53,
+      "latest_target_summary": "智邦未來成長動能主要來自800G交換器持續放量，以及液冷相關產品開始貢獻，並搭配2026至2027年大規模擴產支撐出貨成長。雖然毛利率可能受零組件漲價與營運規模擴大影響，但AI資本支出仍強，且主要客戶展望正向，整體2027年營運動能可望延續。",
+      "median_target": 3100.0,
+      "potential_return": 91.36,
       "entries": [
+        {
+          "date": "20261130",
+          "broker": "永豐金",
+          "rating": "買進",
+          "target": 2260.0,
+          "close": 1620.0,
+          "summary": "智邦未來成長動能主要來自800G交換器持續放量，以及液冷相關產品開始貢獻，並搭配2026至2027年大規模擴產支撐出貨成長。雖然毛利率可能受零組件漲價與營運規模擴大影響，但AI資本支出仍強，且主要客戶展望正向，整體2027年營運動能可望延續。"
+        },
+        {
+          "date": "20261130",
+          "broker": "國泰",
+          "rating": "買進",
+          "target": 2000.0,
+          "close": 1620.0,
+          "summary": "智邦未來兩年營運動能主要來自AI加速卡、800G高階網路交換器與後續1.6T產品接續放量，且資料中心高階規格升級與美系客戶擴大建置將支撐需求。短期受零組件供給改善、產品組合轉佳與產能擴充帶動，4Q26與27年營運皆有機會續創新高；但年底旺季將過、且AI資料中心建置仍有遞延疑慮，評價也因此下修。"
+        },
+        {
+          "date": "20261130",
+          "broker": "國票",
+          "rating": "買進",
+          "target": 2125.0,
+          "close": 1620.0,
+          "summary": "智邦未來成長動能來自800G交換器滲透率持續提升、1.6T液冷交換器與OCS/OWS/CPO等高階產品放量，以及Trainium 3機櫃由加速卡逐步轉向整櫃出貨。2027年起，隨新客戶拉貨、新產能啟用與Consign認列模式擴大，營收與獲利仍有望維持高成長。"
+        },
+        {
+          "date": "20261130",
+          "broker": "國票",
+          "rating": "買進",
+          "target": 2125.0,
+          "close": 1620.0,
+          "summary": "智邦未來成長動能來自800G交換器滲透率持續提升、1.6T液冷交換器與OCS/OWS/CPO等高階產品放量，以及Trainium 3機櫃由加速卡逐步轉向整櫃出貨。2027年起，隨新客戶拉貨、新產能啟用與Consign認列模式擴大，營收與獲利仍有望維持高成長。"
+        },
+        {
+          "date": "20261130",
+          "broker": "富邦證券",
+          "rating": "買進",
+          "target": 2290.0,
+          "close": 1620.0,
+          "summary": "智邦未來成長動能主要來自全球AI基礎建設資本支出持續大幅擴張，以及2026~2027年全球產能與研發布局同步升級。公司透過五國製造平台與海外研發據點，強化光學整合、液冷、機櫃級系統整合與在地化交付能力；同時CPO與NPO雙軌並進，對應不同客戶需求，支撐中長期交換器升級與光通訊商機。"
+        },
+        {
+          "date": "20261130",
+          "broker": "富邦證券",
+          "rating": "買進",
+          "target": 2290.0,
+          "close": 1620.0,
+          "summary": "智邦未來成長動能主要來自全球AI基礎建設資本支出持續大幅擴張，以及2026~2027年全球產能與研發布局同步升級。公司透過五國製造平台與海外研發據點，強化光學整合、液冷、機櫃級系統整合與在地化交付能力；同時CPO與NPO雙軌並進，對應不同客戶需求，支撐中長期交換器升級與光通訊商機。"
+        },
         {
           "date": "20261116",
           "broker": "富邦證券",
@@ -10320,6 +10344,14 @@
         },
         {
           "date": "20260807",
+          "broker": "摩根大通證券",
+          "rating": "Overweight",
+          "target": 3700.0,
+          "close": 2215.0,
+          "summary": "智邦短期動能來自AWS T3拉貨、800G/1.6T交換器升級與資料中心網通需求延續，3Q26營收可望季增25%以上。雖然AWS量產、原物料成本上升與NAE比重提高將壓抑毛利率，但規模擴大有助營益率維持韌性。中期則受惠於新專案持續導入、伺服器組裝比重提升，以及海內外擴產，成長動能有望延續到未來1至2年。"
+        },
+        {
+          "date": "20260807",
           "broker": "群益證券",
           "rating": "Buy",
           "target": 3000.0,
@@ -10335,12 +10367,12 @@
           "summary": "智邦受惠AWS Trainium 3 AI card出貨與新大型CSP客戶交換器需求增加，帶動2Q26與7月營收維持高檔，3Q26營收可望再創新高。後續成長動能來自Amazon上修資本支出、AI資料中心朝rack-scale system整合，以及公司技術延伸至OCS與CPO交換器；但若主要客戶供應鏈調整，營收仍可能波動。"
         },
         {
-          "date": "20260807",
-          "broker": "摩根大通證券",
-          "rating": "Overweight",
-          "target": 3700.0,
-          "close": 2215.0,
-          "summary": "智邦短期動能來自AWS T3拉貨、800G/1.6T交換器升級與資料中心網通需求延續，3Q26營收可望季增25%以上。雖然AWS量產、原物料成本上升與NAE比重提高將壓抑毛利率，但規模擴大有助營益率維持韌性。中期則受惠於新專案持續導入、伺服器組裝比重提升，以及海內外擴產，成長動能有望延續到未來1至2年。"
+          "date": "20260806",
+          "broker": "大和",
+          "rating": "Buy",
+          "target": 3666.0,
+          "close": 2410.0,
+          "summary": "智邦2Q26營運明顯優於預期，主因新一代ASIC AI卡自6月起放量，帶動營收與獲利同步成長，且毛利率、營益率也因營運槓桿與800G交換器需求穩健而改善。展望3Q26，成長動能仍在，但終端客戶因關鍵零組件缺貨而放緩下單，短期可能出現雜音；不過下半年ASIC AI伺服器需求仍被看好，後續表現有望優於原先期待。"
         },
         {
           "date": "20260806",
@@ -10349,14 +10381,6 @@
           "target": 3688.0,
           "close": 2410.0,
           "summary": "Q226獲利與營收優於預期，主要受新社群客戶800G雲端交換器拉貨與Trainium 3 AI卡放量帶動，且產品組合與營運槓桿改善。Q326在持續出貨動能下，營收可望再季增，但ASIC、PCB、MLCC與記憶體等零組件供應仍限制短期接單消化。後續動能看Trainium 3/4、800G/1.6T交換器、液冷導入與OCS等新案推升內容價值，帶動2027年後成長延續。"
-        },
-        {
-          "date": "20260806",
-          "broker": "大和",
-          "rating": "Buy",
-          "target": 3666.0,
-          "close": 2410.0,
-          "summary": "智邦2Q26營運明顯優於預期，主因新一代ASIC AI卡自6月起放量，帶動營收與獲利同步成長，且毛利率、營益率也因營運槓桿與800G交換器需求穩健而改善。展望3Q26，成長動能仍在，但終端客戶因關鍵零組件缺貨而放緩下單，短期可能出現雜音；不過下半年ASIC AI伺服器需求仍被看好，後續表現有望優於原先期待。"
         },
         {
           "date": "20260806",
@@ -10687,17 +10711,17 @@
           "summary": "未來的營運預期主要受到AI驅動的網絡成長影響，預期2026至2027年的收入同比增長會達到34%及33%。公司預計在AI ASIC和網絡的結構性成長上有關鍵收益，特別是在新一代ASIC伺服器的擴展中。"
         }
       ],
-      "recent_count": 27,
+      "recent_count": 33,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.7988
+      "percent_b": 0.8519
     },
     {
       "stock_id": "2356",
       "stock_name": "英業達",
-      "close": 41.9,
+      "close": 42.4,
       "max_target": 65.0,
       "max_target_date": "20261110",
       "max_target_broker": "花旗美邦證券",
@@ -10709,7 +10733,7 @@
       "latest_target_rating": "Neutral",
       "latest_target_summary": "英業達未來成長主軸仍是伺服器，尤其 AI 伺服器比重持續提高，將帶動營收擴張，但產品組合轉向也使毛利率承壓。2026年後獲利成長主要來自商用PC需求回溫與AI伺服器量產放大；不過估值已反映近期待利多，股價後續催化將取決於AI伺服器與一般伺服器需求是否優於預期。",
       "median_target": 58.0,
-      "potential_return": 38.42,
+      "potential_return": 36.79,
       "entries": [
         {
           "date": "20261112",
@@ -10971,14 +10995,14 @@
       "recent_count": 14,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2525
+      "percent_b": 0.2897
     },
     {
       "stock_id": "2357",
       "stock_name": "華碩",
-      "close": 799.0,
+      "close": 818.0,
       "max_target": 1200.0,
       "max_target_date": "20261113",
       "max_target_broker": "元大投顧",
@@ -10990,7 +11014,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "華碩未來成長主軸來自伺服器與AI PC。2026/27年Server（含IoT、RTX Spark）營收可望大幅成長，成為主要動能；RTX Spark相關AI PC產品已於4Q26推出，預購需求強勁，亦有助帶動換機與高階產品比重提升。雖然2026年PC受記憶體漲價影響需求偏弱，但終端產品可望順利轉嫁成本，加上費用控制得宜，整體營業利益率仍有上升空間。",
       "median_target": 980.0,
-      "potential_return": 22.65,
+      "potential_return": 19.8,
       "entries": [
         {
           "date": "20261113",
@@ -11404,14 +11428,14 @@
       "recent_count": 13,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2046
+      "percent_b": 0.32
     },
     {
       "stock_id": "2359",
       "stock_name": "所羅門",
-      "close": 76.5,
+      "close": 82.6,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -11445,14 +11469,14 @@
       "recent_count": 0,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1836
+      "percent_b": 0.3127
     },
     {
       "stock_id": "2360",
       "stock_name": "致茂",
-      "close": 1095.0,
+      "close": 1175.0,
       "max_target": 3270.0,
       "max_target_date": "20261030",
       "max_target_broker": "美林證券",
@@ -11464,7 +11488,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "致茂近期預估10月EPS達NT$5.39，已達第4季估算的42%至38%，顯示需求與出貨動能仍強。10月母公司營收月增4%，在合併營收月減9%下，反映電力測試與半導體/光電產品組合轉佳；稅前淨利率升至48%，可望帶動第4季毛利率回升。未來表現仍取決於高效能運算相關半導體測試需求，以及EV電池產能投資回溫速度。",
       "median_target": 2960.0,
-      "potential_return": 170.32,
+      "potential_return": 151.91,
       "entries": [
         {
           "date": "20261105",
@@ -12062,19 +12086,19 @@
       "recent_count": 13,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2902
+      "percent_b": 0.3842
     },
     {
       "stock_id": "2367",
       "stock_name": "燿華",
       "market": "上市",
       "has_target_price": false,
-      "close": 33.95,
-      "close_date": "20261127",
+      "close": 37.5,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3028,
+      "percent_b": 0.5912,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -12093,7 +12117,7 @@
     {
       "stock_id": "2368",
       "stock_name": "金像電",
-      "close": 995.0,
+      "close": 1020.0,
       "max_target": 2000.0,
       "max_target_date": "20261111",
       "max_target_broker": "凱基證券",
@@ -12105,7 +12129,7 @@
       "latest_target_rating": "增加持股",
       "latest_target_summary": "金像電3Q26毛利率創高，4Q26伺服器與網通需求仍強，營運可望維持高檔；雖NB需求較弱且年底盤點可能干擾，但AI伺服器占比提升、產品組合改善與適度漲價有助支撐獲利。2027年起受惠AWS與Google導入更高層數HDI混合HLC PCB，加上擴產陸續到位，成長動能可望延續。",
       "median_target": 1600.0,
-      "potential_return": 60.8,
+      "potential_return": 56.86,
       "entries": [
         {
           "date": "20261111",
@@ -12423,14 +12447,14 @@
       "recent_count": 12,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.6598
+      "percent_b": 0.7598
     },
     {
       "stock_id": "2376",
       "stock_name": "技嘉",
-      "close": 273.5,
+      "close": 270.5,
       "max_target": 535.0,
       "max_target_date": "20261005",
       "max_target_broker": "國泰",
@@ -12442,7 +12466,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "未來幾季營運動能仍偏正向，主因 AI 伺服器與 neo-cloud 需求維持強勁，帶動高階 AI 伺服器與機櫃系統出貨成長，產品組合改善可支撐毛利率。不過，短期仍需留意 GB/VR 產品占比上升對毛利率的影響，以及地緣政治、法規與資料中心建置延遲可能使部分訂單遞延至後續年度。",
       "median_target": 420.0,
-      "potential_return": 53.56,
+      "potential_return": 55.27,
       "entries": [
         {
           "date": "20261116",
@@ -12728,14 +12752,14 @@
       "recent_count": 10,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2889
+      "percent_b": 0.281
     },
     {
       "stock_id": "2377",
       "stock_name": "微星",
-      "close": 128.5,
+      "close": 132.0,
       "max_target": 155.0,
       "max_target_date": "20261113",
       "max_target_broker": "富邦證券",
@@ -12747,7 +12771,7 @@
       "latest_target_rating": "Neutral",
       "latest_target_summary": "MSI 3Q26獲利明顯優於預期，主因售價轉嫁成本與高階產品組合改善。4Q26雖有季節性出貨下滑，但ASP續漲與伺服器業務增加可部分抵銷；進入2027年後，PC需求仍偏弱、記憶體漲價使轉嫁空間縮小，整體成長動能有限，股價上檔空間也較受限制。",
       "median_target": 145.0,
-      "potential_return": 12.84,
+      "potential_return": 9.85,
       "entries": [
         {
           "date": "20261113",
@@ -12913,14 +12937,14 @@
       "recent_count": 10,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2553
+      "percent_b": 0.3518
     },
     {
       "stock_id": "2379",
       "stock_name": "瑞昱",
-      "close": 730.0,
+      "close": 736.0,
       "max_target": 920.0,
       "max_target_date": "20261030",
       "max_target_broker": "富邦證券",
@@ -12932,7 +12956,7 @@
       "latest_target_rating": "Equal-weight",
       "latest_target_summary": "瑞昱在PC需求疲弱下仍相對具韌性，主因是產品組合多元與平台無關策略。短期客戶庫存調整較像出貨時點變動，而非基本需求轉弱；但舊款DRAM價格偏高仍壓抑裝置BOM成本，可能延後邊緣AI與其他消費性應用的擴散。未來邊緣伺服器與邊緣AI具結構性成長機會，並可望受高速SerDes與整合式AI方案持續開發帶動；記憶體價格正常化也可能成為下游需求回升的催化劑。",
       "median_target": 800.0,
-      "potential_return": 9.59,
+      "potential_return": 8.7,
       "entries": [
         {
           "date": "20261119",
@@ -13474,14 +13498,14 @@
       "recent_count": 17,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.4458
+      "percent_b": 0.5139
     },
     {
       "stock_id": "2382",
       "stock_name": "廣達",
-      "close": 281.0,
+      "close": 277.5,
       "max_target": 450.0,
       "max_target_date": "20261112",
       "max_target_broker": "花旗美邦證券",
@@ -13493,7 +13517,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "廣達未來成長主軸在AI機櫃放量與AI代理帶動通用型伺服器需求，預估2027年伺服器營收佔比將升至85%~90%，其中AI伺服器可望達80%以上。新世代機櫃ASP顯著提高、非GPU解決方案占比上升，將推升營收與營業利益；但高單價機櫃與筆電成本上漲會壓抑毛利率，筆電業務比重下降後影響有限。",
       "median_target": 385.0,
-      "potential_return": 37.01,
+      "potential_return": 38.74,
       "entries": [
         {
           "date": "20261125",
@@ -14107,14 +14131,14 @@
       "recent_count": 29,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.4246
+      "percent_b": 0.4006
     },
     {
       "stock_id": "2383",
       "stock_name": "台光電",
-      "close": 3660.0,
+      "close": 3965.0,
       "max_target": 11700.0,
       "max_target_date": "20261029",
       "max_target_broker": "高盛證券",
@@ -14126,7 +14150,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "未來成長動能主要來自 AI 伺服器、交換器與 ASIC 平台帶動高階 CCL 需求持續升級，產品組合朝 M7+、M8/M9/M10 提升，有助於營收與毛利擴張。公司同時加速擴產，若產能如期開出並維持供需偏緊，未來幾年獲利可望延續高成長；但若 AI 需求放緩、擴產延遲或價格動能轉弱，成長與獲利彈性將下修。",
       "median_target": 8425.0,
-      "potential_return": 130.19,
+      "potential_return": 112.48,
       "entries": [
         {
           "date": "20261123",
@@ -14740,14 +14764,14 @@
       "recent_count": 17,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3458
+      "percent_b": 0.5104
     },
     {
       "stock_id": "2395",
       "stock_name": "研華",
-      "close": 589.0,
+      "close": 617.0,
       "max_target": 860.0,
       "max_target_date": "20261109",
       "max_target_broker": "康和證券",
@@ -14759,7 +14783,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "研華2027年展望維持正向，主因Edge AI與工業自動化需求續強，北美、歐洲與中國多個應用領域同步帶動成長。不過2026至2027年仍有成本壓力，且部分關鍵零組件供應受限，毛利率回升速度有限。整體來看，營收與獲利仍可望延續成長，但短期4Q26展望略低於預期，股價受系統性風險修正後，評價吸引力提升。",
       "median_target": 782.0,
-      "potential_return": 32.77,
+      "potential_return": 26.74,
       "entries": [
         {
           "date": "20261125",
@@ -15429,14 +15453,14 @@
       "recent_count": 28,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.441
+      "percent_b": 0.6584
     },
     {
       "stock_id": "2404",
       "stock_name": "漢唐",
-      "close": 910.0,
+      "close": 988.0,
       "max_target": 1825.0,
       "max_target_date": "20261001",
       "max_target_broker": "群益證券",
@@ -15448,7 +15472,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "漢唐未來營運看法偏樂觀，主因建廠需求仍遠大於供給，且AI與相關需求帶動客戶建廠動能可望延續至2029年。公司目前在手訂單金額高，且2H26仍有增加空間，另美國建廠與先進封裝相關訂單尚有後續認列機會，將支撐未來幾季至未來兩年的成長。",
       "median_target": 1165.0,
-      "potential_return": 28.02,
+      "potential_return": 17.91,
       "entries": [
         {
           "date": "20261113",
@@ -15598,14 +15622,14 @@
       "recent_count": 3,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3109
+      "percent_b": 0.6532
     },
     {
       "stock_id": "2408",
       "stock_name": "南亞科",
-      "close": 306.0,
+      "close": 338.5,
       "max_target": 850.0,
       "max_target_date": "20261012",
       "max_target_broker": "摩根大通證券",
@@ -15617,7 +15641,7 @@
       "latest_target_rating": "TRADING BUY",
       "latest_target_summary": "AI運算帶動整體DRAM需求強勁成長，記憶體產業景氣循環已進入長期結構性擴張。南亞科受惠AI基礎設施拉貨與長約效益，3Q26獲利明顯改善；後續在現有廠區滿載、低庫存與5A新廠於4Q27起貢獻出貨下，2027年營運仍可望維持高檔，但報價漲幅收斂與AI投資疑慮也使評價空間趨於保守。",
       "median_target": 660.0,
-      "potential_return": 115.69,
+      "potential_return": 94.98,
       "entries": [
         {
           "date": "20261105",
@@ -16420,17 +16444,17 @@
           "summary": "南亞科在未來兩年內的財務展望顯示，公司將受惠於記憶體市場的供應緊縮和需求增長，尤其是DDR4及DDR5的價格上升。預期公司2026年EPS將升至23.25元。中國長鑫存儲產能減半是價格上升的主要驅動因素之一。南亞科毛利率預計將達到歷史高點，尤其是2026年的全年毛利率將達64.5%。公司將受益於國際大廠退出DDR4市場所留下的需求缺口，並預料會在AI市場中獲得重大優勢。"
         }
       ],
-      "recent_count": 23,
+      "recent_count": 22,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2464
+      "percent_b": 0.4109
     },
     {
       "stock_id": "2409",
       "stock_name": "友達",
-      "close": 25.7,
+      "close": 26.2,
       "max_target": 38.0,
       "max_target_date": "20261030",
       "max_target_broker": "元大投顧",
@@ -16442,7 +16466,7 @@
       "latest_target_rating": "中立",
       "latest_target_summary": "友達短期仍受IT需求疲弱與零組件漲價影響，顯示業務與毛利承壓，4Q26營收續季減、獲利改善有限。非顯示業務如車用與垂直場域相對穩定，但仍難完全抵銷本業下滑。Micro LED、光通訊與玻璃基板等新事業布局積極，惟多數仍在送樣、試產與驗證階段，對營收貢獻預期需待未來2至3年後逐步顯現。",
       "median_target": 26.2,
-      "potential_return": 1.95,
+      "potential_return": 0.0,
       "entries": [
         {
           "date": "20261110",
@@ -16784,14 +16808,14 @@
       "recent_count": 8,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2561
+      "percent_b": 0.3178
     },
     {
       "stock_id": "2421",
       "stock_name": "建準",
-      "close": 123.0,
+      "close": 125.0,
       "max_target": 265.0,
       "max_target_date": "20261103",
       "max_target_broker": "大和",
@@ -16803,7 +16827,7 @@
       "latest_target_rating": "增加持股",
       "latest_target_summary": "建準 3Q26 獲利優於預期，主要受惠毛利率與營益率提升，產品組合改善帶動伺服器與工業應用成長。4Q26 營收預期續季增，動能來自伺服器、網通及工業應用，且 ASIC AI 伺服器、800G/1.6T 交換機升級與大型 EC 風扇產能擴增，將支撐 2027 年營收與獲利續成長。",
       "median_target": 265.0,
-      "potential_return": 115.45,
+      "potential_return": 112.0,
       "entries": [
         {
           "date": "20261109",
@@ -16881,19 +16905,19 @@
       "recent_count": 3,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2675
+      "percent_b": 0.3243
     },
     {
       "stock_id": "2425",
       "stock_name": "承啟",
       "market": "上市",
       "has_target_price": false,
-      "close": 23.0,
-      "close_date": "20261127",
+      "close": 23.95,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1211,
+      "percent_b": 0.2236,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -16912,7 +16936,7 @@
     {
       "stock_id": "2439",
       "stock_name": "美律",
-      "close": 61.9,
+      "close": 62.7,
       "max_target": 76.0,
       "max_target_date": "20261102",
       "max_target_broker": "玉山證券",
@@ -16924,7 +16948,7 @@
       "latest_target_rating": "中立",
       "latest_target_summary": "美律2026年營運仍受消費性需求疲弱、原物料緊缺與漲價壓力影響，4Q26雖有Speaker與歐系藍牙音箱新品帶動，但耳機業務受物料短缺與iPhone部分機種延後上市拖累，獲利仍偏保守。2027年在新產品陸續量產、非中產能擴大及整合MWT Holding後，營收可望續成長，但原料成本壓力與終端需求回溫速度仍是關鍵變數。",
       "median_target": 76.0,
-      "potential_return": 22.78,
+      "potential_return": 21.21,
       "entries": [
         {
           "date": "20261102",
@@ -17050,14 +17074,14 @@
       "recent_count": 1,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1703
+      "percent_b": 0.2204
     },
     {
       "stock_id": "2449",
       "stock_name": "京元電子",
-      "close": 188.0,
+      "close": 194.5,
       "max_target": 390.0,
       "max_target_date": "20261002",
       "max_target_broker": "野村證券",
@@ -17069,7 +17093,7 @@
       "latest_target_rating": "Overweight",
       "latest_target_summary": "公司提到AI需求仍強，尤其最大客戶持續要求增加無塵室建置，2027年需求幾乎已確定且近一個月未見變化。產能持續擴充下，若客戶願意以自有設備支應，可降低折舊壓力；在產能緊俏下，也會優先服務AI與測試時間較長、毛利較高的產品，整體毛利率趨勢仍偏向上行。",
       "median_target": 315.0,
-      "potential_return": 67.55,
+      "potential_return": 61.95,
       "entries": [
         {
           "date": "20261119",
@@ -17345,19 +17369,19 @@
         },
         {
           "date": "20260511",
-          "broker": "永豐金",
-          "rating": "買進",
-          "target": 369.0,
-          "close": 299.5,
-          "summary": "京元電子於IC測試領域持續展現成長潛力，透過資本支出擴張產能以迎合新客戶需求，並在AI GPU產品測試需求及相關技術整合方面取得優勢。考量整體業務在2027年快速成長的可能，該公司未來的營運仍具值得期待的空間。"
-        },
-        {
-          "date": "20260511",
           "broker": "元大投顧",
           "rating": "買進",
           "target": 370.0,
           "close": 299.5,
           "summary": "京元電子於2026年第1季展現穩健的營運基礎，儘管費用增加導致獲利略低於市場預期，但通訊晶片表現超越預期。第2季預料因Rubin GPU開始出貨及通訊類晶片的成長，營收和獲利均將顯著提升。此外，公司在AI晶片及ASIC領域的深入布局，預期將持續提升其在先進製程測試業務的市場占比，未來成長可期。"
+        },
+        {
+          "date": "20260511",
+          "broker": "永豐金",
+          "rating": "買進",
+          "target": 369.0,
+          "close": 299.5,
+          "summary": "京元電子於IC測試領域持續展現成長潛力，透過資本支出擴張產能以迎合新客戶需求，並在AI GPU產品測試需求及相關技術整合方面取得優勢。考量整體業務在2027年快速成長的可能，該公司未來的營運仍具值得期待的空間。"
         },
         {
           "date": "20260508",
@@ -17366,14 +17390,6 @@
           "target": 380.0,
           "close": 311.0,
           "summary": "京元電子在2026年展望基於資本支出的增加及AI晶片需求的支撐，預示了業務成長的持續性。然而，在短期內由於研發投入及運營擴展導致的費用上升，淨利與EPS呈現一定壓力。公司採取的策略包括擴大測試產能以應對AI相關晶片的需求增長，並將重點放在提升毛利率上。"
-        },
-        {
-          "date": "20260508",
-          "broker": "花旗美邦證券",
-          "rating": "Buy",
-          "target": 400.0,
-          "close": 311.0,
-          "summary": "京元電子 2026 年首季獲利因營運成本增加稍低預期，但保持AI半導體測試需求強勁，預期全年營收將穩健增長，並以擴大投資以支撐未來成長。"
         },
         {
           "date": "20260508",
@@ -17390,6 +17406,14 @@
           "target": 435.0,
           "close": 311.0,
           "summary": "京元電子於2026財年第一季表現優異，受益於人工智慧 ASIC 與 GPU 測試需求的增長。管理層預測未來幾季業績將持續提升，並透過擴展領先節點測試以增強毛利率。預估2027年的成長將由分散的客戶基礎與高度測試需求推動。"
+        },
+        {
+          "date": "20260508",
+          "broker": "花旗美邦證券",
+          "rating": "Buy",
+          "target": 400.0,
+          "close": 311.0,
+          "summary": "京元電子 2026 年首季獲利因營運成本增加稍低預期，但保持AI半導體測試需求強勁，預期全年營收將穩健增長，並以擴大投資以支撐未來成長。"
         },
         {
           "date": "20260508",
@@ -17433,19 +17457,19 @@
         },
         {
           "date": "20260313",
-          "broker": "康和證券",
-          "rating": "買進",
-          "target": 365.0,
-          "close": 295.5,
-          "summary": "京元電子在AI領域的測試服務需求持續增加，產能擴充計畫順利進行，未來營收及利潤預期穩步增長，受惠於高端晶片相關需求的提升，公司的營運表現和市場地位均具看好潛力。"
-        },
-        {
-          "date": "20260313",
           "broker": "宏遠證券",
           "rating": "買進",
           "target": 350.0,
           "close": 295.5,
           "summary": "京元電子受惠於AI與HPC趨勢，其高階測試需求持續增長，公司2026年的資本支出將顯著提升以擴大產能以應對市場需求。事業營收預計逐季成長，毛利率保持在高水平，公司展望未來市場有望再創新高。"
+        },
+        {
+          "date": "20260313",
+          "broker": "康和證券",
+          "rating": "買進",
+          "target": 365.0,
+          "close": 295.5,
+          "summary": "京元電子在AI領域的測試服務需求持續增加，產能擴充計畫順利進行，未來營收及利潤預期穩步增長，受惠於高端晶片相關需求的提升，公司的營運表現和市場地位均具看好潛力。"
         },
         {
           "date": "20260309",
@@ -17582,27 +17606,19 @@
           "target": 308.0,
           "close": 267.0,
           "summary": "2026年，京元電子預估營收將成長40%，顯示強勁的業務增長動力。其資本支出計劃已全面擴大，並加強了在AI半導體測試領域的市場能力，主要受益於AI芯片需求的持續增長以及重大客戶的支持。KYEC 的長期業務可視性來自裝置製造的效能需求，並將於2028年保持顯著的成長率。"
-        },
-        {
-          "date": "20251204",
-          "broker": "永豐金",
-          "rating": "買進",
-          "target": 250.0,
-          "close": 220.5,
-          "summary": "未來幾年，隨著人工智慧（AI）應用的提升，該公司將面對快速增長的測試需求。管理層表示，從2025年開始，公司將投入大量資本來擴充無塵室與生產設備，因應顧客對產能的高需求，尤其是在AI和GPU產品的測試上。預期2026年新工廠的投入將大幅增加折舊費用，但同時也將支持營收顯著增長。2025年，公司營收預計達到348億元，同比增長29.7%，而2026年預計收入達到481.4億元，增長38.2%。這種成長的推動力來自新產品的上市和使用量的加大，特別是在人工智慧相關領域。公司將繼續密切關注市場動態，以保持其競爭優勢。"
         }
       ],
-      "recent_count": 22,
+      "recent_count": 21,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.315
+      "percent_b": 0.3839
     },
     {
       "stock_id": "2454",
       "stock_name": "聯發科",
-      "close": 3705.0,
+      "close": 3995.0,
       "max_target": 7300.0,
       "max_target_date": "20261110",
       "max_target_broker": "瑞銀證券",
@@ -17614,7 +17630,7 @@
       "latest_target_rating": "Overweight",
       "latest_target_summary": "聯發科在 AI ASIC 領域具成長動能，特別是 TPU 新世代專案有機會持續取得，且單顆晶片收入高於前一代，帶動 2027 年後營收延續成長的可能性。若 ABF 與 EMIB-T substrate 供應改善，出貨與營收可進一步提升；同時 ASIC 獲利率有望隨高占比營收改善。不過手機需求仍受中國記憶體成本與需求疲弱影響，短期仍具挑戰。",
       "median_target": 6000.0,
-      "potential_return": 61.94,
+      "potential_return": 50.19,
       "entries": [
         {
           "date": "20261119",
@@ -18873,29 +18889,29 @@
           "summary": "聯發科預計於2027年受惠於ASIC晶片需求的大幅增長，特別在伺服器及人工智慧設計應用方面，展望未來成長動能。Google與其他主要客戶的合作擴大以及成熟的晶片設計能力，將助力公司在多方面獲得穩定的高階訂單。儘管高端智慧手機市場面臨挑戰，公司在伺服器及人工智慧應用市場的努力和抓住機會將有助於業績的進一步提升。公司將持續著重於新應用的技術創新，強化市場布局以爭取更多的增長空間。"
         }
       ],
-      "recent_count": 43,
+      "recent_count": 40,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.368
+      "percent_b": 0.7652
     },
     {
       "stock_id": "2467",
       "stock_name": "志聖",
-      "close": 246.0,
-      "max_target": 755.0,
-      "max_target_date": "20260831",
-      "max_target_broker": "永豐金",
-      "max_target_rating": "買進",
-      "max_target_summary": "志聖未來成長主要來自半導體先進封裝與高階PCB雙引擎。隨CoWoS、SoIC與OSAT先進封裝持續擴產，加上封裝尺寸放大、製程站點增加與翹曲/除泡控制需求提升，設備含量將上升；同時AI伺服器帶動HDI/HLC與ABF載板重啟投資，2027年後動能可望延續。",
+      "close": 262.0,
+      "max_target": 480.0,
+      "max_target_date": "20261104",
+      "max_target_broker": "凱基證券",
+      "max_target_rating": "增加持股",
+      "max_target_summary": "志聖 3Q26 獲利低於預期，主因產品組合不佳與中國 PCB 設備市場價格競爭，壓抑毛利率。短期看，4Q26 產品組合預期與3Q26相近，年底毛利改善有限；2027年雖仍有先進封裝與IC載板擴產帶動，但CoWoS需求反映時點提前，成長動能與毛利率改善幅度可能不如先前樂觀。",
       "latest_target": 358.0,
       "latest_target_date": "20261119",
       "latest_target_broker": "永豐金",
       "latest_target_rating": "買進",
       "latest_target_summary": "志聖短期獲利受產品組合轉弱與中國PCB低階設備價格競爭影響，3Q26表現不如預期，但訂單能見度仍高，年底在手訂單可望倍增。後續成長動能來自半導體先進封裝產能建置外溢、HDI/HLC PCB與ABF載板需求接力放量，以及2028年後載板挖槽嵌入製程帶來的新設備需求；惟短期PCB/HLC急單仍可能壓抑毛利率改善幅度。",
-      "median_target": 465.0,
-      "potential_return": 89.02,
+      "median_target": 450.0,
+      "potential_return": 71.76,
       "entries": [
         {
           "date": "20261119",
@@ -19082,17 +19098,17 @@
           "summary": "志聖在2025年展現優異營運表現，截至2026年，預期先進封裝與PCB相關業務將持續推升整體成長。台積電的封裝產能擴增及設備需求，搭配PCB廠東南亞市場的擴展，為志聖的業績帶來穩定支撐。公司透過加強站點滲透率及優化產品組合，而看好其營收及盈利表現持續增長。"
         }
       ],
-      "recent_count": 6,
+      "recent_count": 5,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2567
+      "percent_b": 0.3301
     },
     {
       "stock_id": "2472",
       "stock_name": "立隆電",
-      "close": 137.5,
+      "close": 149.0,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -19150,14 +19166,14 @@
       "recent_count": 0,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2481
+      "percent_b": 0.3982
     },
     {
       "stock_id": "2474",
       "stock_name": "可成",
-      "close": 198.0,
+      "close": 199.0,
       "max_target": 205.0,
       "max_target_date": "20261106",
       "max_target_broker": "凱基證券",
@@ -19169,7 +19185,7 @@
       "latest_target_rating": "UNDERPERFORM",
       "latest_target_summary": "未來展望偏保守，主因PC景氣仍疲弱，2026年出貨預估將雙位數下滑，且2027年仍偏低迷；同時零組件短缺已影響3Q26 PC業務表現。不過，AI伺服器專案與AI PC產品正逐步放量，非PC新事業也預期在2027年開始有較明顯貢獻，若新事業落地順利，成長動能可望改善。",
       "median_target": 181.5,
-      "potential_return": -8.33,
+      "potential_return": -8.79,
       "entries": [
         {
           "date": "20261109",
@@ -19255,14 +19271,14 @@
       "recent_count": 4,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.7048
+      "percent_b": 0.7378
     },
     {
       "stock_id": "2481",
       "stock_name": "強茂",
-      "close": 93.6,
+      "close": 98.2,
       "max_target": 214.0,
       "max_target_date": "20260911",
       "max_target_broker": "野村證券",
@@ -19274,7 +19290,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "未來成長動能主要來自車用市佔持續擴大，以及雲端資料中心與AI伺服器新世代平台功率元件拉貨需求攀升。車用產品營收比重維持高檔且成長強勁，AI與雲端運算占比亦逐步提升；加上新封測廠加入營運，有助強化東南亞供應能力並支撐後續放量。",
       "median_target": 188.0,
-      "potential_return": 100.85,
+      "potential_return": 91.45,
       "entries": [
         {
           "date": "20261125",
@@ -19464,19 +19480,19 @@
       "recent_count": 7,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1862
+      "percent_b": 0.2708
     },
     {
       "stock_id": "2489",
       "stock_name": "瑞軒",
       "market": "上市",
       "has_target_price": false,
-      "close": 27.9,
-      "close_date": "20261127",
+      "close": 29.7,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2195,
+      "percent_b": 0.3738,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -19495,7 +19511,7 @@
     {
       "stock_id": "2492",
       "stock_name": "華新科",
-      "close": 210.0,
+      "close": 229.0,
       "max_target": 315.0,
       "max_target_date": "20261109",
       "max_target_broker": "國票",
@@ -19507,7 +19523,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "華新科未來成長主要來自 AI 伺服器與高效能運算需求擴張，帶動高階 MLCC 與晶片電阻出貨、ASP 與產品組合同步改善；加上產能接近滿載、漲價效益發酵，以及 2026 年擴充 AI 與高階被動元件產能，2027 年營收與獲利仍有延續成長空間。",
       "median_target": 315.0,
-      "potential_return": 50.0,
+      "potential_return": 37.55,
       "entries": [
         {
           "date": "20261109",
@@ -19521,9 +19537,9 @@
       "recent_count": 1,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2368
+      "percent_b": 0.3266
     },
     {
       "stock_id": "2507",
@@ -19552,7 +19568,7 @@
     {
       "stock_id": "2634",
       "stock_name": "漢翔",
-      "close": 47.55,
+      "close": 49.05,
       "max_target": 73.5,
       "max_target_date": "20261006",
       "max_target_broker": "國泰",
@@ -19564,7 +19580,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "漢翔 3Q26 受高教機持續交機帶動，營收與獲利可望年增，且民用業務持續取得新訂單，將成為後續成長動能。展望 2027 年，無人機預算案通過後，無人機業務預期開始實質貢獻營收獲利，帶動整體營運回升。不過，缺工缺料若持續擴大，民用業務發展可能延遲，影響成長節奏。",
       "median_target": 67.0,
-      "potential_return": 40.9,
+      "potential_return": 36.6,
       "entries": [
         {
           "date": "20261104",
@@ -19778,19 +19794,19 @@
       "recent_count": 3,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1648
+      "percent_b": 0.2777
     },
     {
       "stock_id": "2646",
       "stock_name": "星宇航空",
       "market": "上市",
       "has_target_price": false,
-      "close": 18.7,
-      "close_date": "20261127",
+      "close": 18.75,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1432,
+      "percent_b": 0.2007,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -19809,7 +19825,7 @@
     {
       "stock_id": "3008",
       "stock_name": "大立光",
-      "close": 4425.0,
+      "close": 4590.0,
       "max_target": 11830.0,
       "max_target_date": "20261012",
       "max_target_broker": "永豐金",
@@ -19821,7 +19837,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "2026年iPhone鏡頭旺季已過，加上綠電成本影響毛利率，短期營運將自11月起轉弱，4Q26與2026年整體獲利恐受手機鏡頭需求下修及漲價壓抑。不過，FAU相關業務已通過初步認證，預計1H27建置量產線、2H27量產，若順利導入美系AI客戶新一代光連結系統，將成為中長期成長動能並支撐評價提升。",
       "median_target": 8095.0,
-      "potential_return": 82.94,
+      "potential_return": 76.36,
       "entries": [
         {
           "date": "20261124",
@@ -20587,14 +20603,14 @@
       "recent_count": 20,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3551
+      "percent_b": 0.4495
     },
     {
       "stock_id": "3013",
       "stock_name": "晟銘電",
-      "close": 60.7,
+      "close": 63.7,
       "max_target": 140.0,
       "max_target_date": "20261013",
       "max_target_broker": "元富證券投顧",
@@ -20606,7 +20622,7 @@
       "latest_target_rating": "BUY",
       "latest_target_summary": "晟銘電 2Q26 本業維持成長，後續動能主要來自 4Q26 起 VR200 與 ASIC 平台放量、機殼與 Sidecar 出貨提升，以及 L11 系統整合業務持續增加。公司已切入 Meta 供應鏈，並在冷卻機櫃與機構件取得認證，若液冷架構持續成為主流，水冷相關業務比重有望再提升，帶動 2027 年營運延續成長。",
       "median_target": 140.0,
-      "potential_return": 130.64,
+      "potential_return": 119.78,
       "entries": [
         {
           "date": "20261013",
@@ -20652,14 +20668,14 @@
       "recent_count": 3,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1893
+      "percent_b": 0.2932
     },
     {
       "stock_id": "3017",
       "stock_name": "奇鋐",
-      "close": 2795.0,
+      "close": 3020.0,
       "max_target": 5200.0,
       "max_target_date": "20261111",
       "max_target_broker": "摩根大通證券",
@@ -20671,7 +20687,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "水冷散熱滲透率持續提升，伺服器與網通需求展望佳，主要動能來自 Vera Rubin 系列與 ASIC 相關水冷板、Rack Manifold 產能開出，以及 3C 產品線機種增加。受產品組合優化與生產效率提升帶動，後續營收與獲利可望維持成長，2026 年以後成長動能仍偏強。",
       "median_target": 4355.0,
-      "potential_return": 55.81,
+      "potential_return": 44.21,
       "entries": [
         {
           "date": "20261124",
@@ -21677,14 +21693,14 @@
       "recent_count": 40,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.5585
+      "percent_b": 0.7988
     },
     {
       "stock_id": "3026",
       "stock_name": "禾伸堂",
-      "close": 364.0,
+      "close": 388.0,
       "max_target": 1080.0,
       "max_target_date": "20261006",
       "max_target_broker": "群益證券",
@@ -21696,7 +21712,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "禾伸堂3Q26獲利明顯優於預期，主因GPU與TPU/ASIC帶動AI電源需求強勁，高階MLCC與100V高容輸出電容出貨提升，產品組合持續優化。展望4Q26至2027年，AI電源規格升級與新產能陸續開出將推升營收與獲利；惟新設備調機、良率爬坡與客戶專案時程仍是變數。",
       "median_target": 825.0,
-      "potential_return": 126.65,
+      "potential_return": 112.63,
       "entries": [
         {
           "date": "20261112",
@@ -21814,14 +21830,14 @@
       "recent_count": 8,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2266
+      "percent_b": 0.2887
     },
     {
       "stock_id": "3030",
       "stock_name": "德律",
-      "close": 215.5,
+      "close": 224.0,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -21847,14 +21863,14 @@
       "recent_count": 0,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3636
+      "percent_b": 0.5194
     },
     {
       "stock_id": "3034",
       "stock_name": "聯詠",
-      "close": 446.0,
+      "close": 456.5,
       "max_target": 606.0,
       "max_target_date": "20261109",
       "max_target_broker": "統一證券",
@@ -21866,7 +21882,7 @@
       "latest_target_rating": "區間操作",
       "latest_target_summary": "聯詠短期受AI基礎建設排擠、記憶體價格高檔與年底庫存調整影響，26Q4營收預期季減，毛利率也因低成本庫存減少而下滑。不過中長期仍有產品佈局更新支撐，包含高階OLED DDIC/TDDI、手機MEMC、Touch Notebook與車用TDDI等新產品導入，2027年營收與獲利仍可維持成長，但受消費性電子成長有限與手機、PC/NB需求受記憶體價格壓抑影響，整體看法偏中性。",
       "median_target": 523.5,
-      "potential_return": 17.38,
+      "potential_return": 14.68,
       "entries": [
         {
           "date": "20261110",
@@ -21958,22 +21974,6 @@
         },
         {
           "date": "20261106",
-          "broker": "瑞銀證券",
-          "rating": "Neutral",
-          "target": 480.0,
-          "close": 495.5,
-          "summary": "短期來看，營運動能偏弱，Q4出貨與獲利率都面臨季減壓力，主因是消費性電子需求疲弱、年終庫存控管，以及低成本庫存效益消退。中期則仍有新產品與 OLED DDI 市占提升支撐，汽車與智慧手機應用可望帶動營收成長，但電視、IT 與傳統 CE 需求放緩，可能使 SoC 成長動能在 2027 年後降溫。"
-        },
-        {
-          "date": "20261106",
-          "broker": "瑞銀證券",
-          "rating": "Neutral",
-          "target": 480.0,
-          "close": 495.5,
-          "summary": "短期來看，營運動能偏弱，Q4出貨與獲利率都面臨季減壓力，主因是消費性電子需求疲弱、年終庫存控管，以及低成本庫存效益消退。中期則仍有新產品與 OLED DDI 市占提升支撐，汽車與智慧手機應用可望帶動營收成長，但電視、IT 與傳統 CE 需求放緩，可能使 SoC 成長動能在 2027 年後降溫。"
-        },
-        {
-          "date": "20261106",
           "broker": "野村證券",
           "rating": "Neutral",
           "target": 480.0,
@@ -21987,6 +21987,22 @@
           "target": 480.0,
           "close": 495.5,
           "summary": "未來幾季動能偏弱，主因消費電子受記憶體成本上升影響，且大型面板需求在前期拉貨後進入修正，帶動4Q26營收與毛利率下滑。2027年仍需觀察手機、PC/NB需求與供應鏈成本壓力，雖持續推出新產品與拓展車用、OLED、SoC及AI ASIC，但短期內新成長動能尚未明顯。"
+        },
+        {
+          "date": "20261106",
+          "broker": "瑞銀證券",
+          "rating": "Neutral",
+          "target": 480.0,
+          "close": 495.5,
+          "summary": "短期來看，營運動能偏弱，Q4出貨與獲利率都面臨季減壓力，主因是消費性電子需求疲弱、年終庫存控管，以及低成本庫存效益消退。中期則仍有新產品與 OLED DDI 市占提升支撐，汽車與智慧手機應用可望帶動營收成長，但電視、IT 與傳統 CE 需求放緩，可能使 SoC 成長動能在 2027 年後降溫。"
+        },
+        {
+          "date": "20261106",
+          "broker": "瑞銀證券",
+          "rating": "Neutral",
+          "target": 480.0,
+          "close": 495.5,
+          "summary": "短期來看，營運動能偏弱，Q4出貨與獲利率都面臨季減壓力，主因是消費性電子需求疲弱、年終庫存控管，以及低成本庫存效益消退。中期則仍有新產品與 OLED DDI 市占提升支撐，汽車與智慧手機應用可望帶動營收成長，但電視、IT 與傳統 CE 需求放緩，可能使 SoC 成長動能在 2027 年後降溫。"
         },
         {
           "date": "20261106",
@@ -22062,6 +22078,14 @@
         },
         {
           "date": "20260807",
+          "broker": "富邦證券",
+          "rating": "中立",
+          "target": 550.0,
+          "close": 542.0,
+          "summary": "聯詠短期受惠於2Q26優於預期的毛利率與獲利表現，但3Q26營收雖仍可季增，毛利率展望轉弱，主因低成本庫存效益減弱、成本壓力持續與產品組合不利。下半年需求因提前拉貨後轉弱，加上部分晶圓及封測價格上漲，獲利動能恐放緩；中期則仰賴多元化AI布局與新專案推進支撐成長。"
+        },
+        {
+          "date": "20260807",
           "broker": "瑞銀證券",
           "rating": "Neutral",
           "target": 540.0,
@@ -22078,11 +22102,11 @@
         },
         {
           "date": "20260807",
-          "broker": "富邦證券",
+          "broker": "統一證券",
           "rating": "中立",
-          "target": 550.0,
+          "target": 622.0,
           "close": 542.0,
-          "summary": "聯詠短期受惠於2Q26優於預期的毛利率與獲利表現，但3Q26營收雖仍可季增，毛利率展望轉弱，主因低成本庫存效益減弱、成本壓力持續與產品組合不利。下半年需求因提前拉貨後轉弱，加上部分晶圓及封測價格上漲，獲利動能恐放緩；中期則仰賴多元化AI布局與新專案推進支撐成長。"
+          "summary": "聯詠2026年獲利表現優於預期，主因本業毛利率明顯回升且業外挹注增加；但後續仍需觀察成本上升是否能順利轉嫁至下游客戶。3Q26營運展望仍優於市場悲觀預期，主要受手機客戶備貨與AI視覺演算需求帶動。惟消費性電子需求偏弱、記憶體及晶圓代工與封測成本持續墊高，預期27年毛利率與成長動能將受壓抑，因此整體看法轉趨保守。"
         },
         {
           "date": "20260807",
@@ -22091,14 +22115,6 @@
           "target": 555.0,
           "close": 542.0,
           "summary": "聯詠1H26表現具韌性，受惠於提前拉貨與新產品推出，但3Q26起消費性需求可能逐步轉弱，2H展望偏保守。雖然美系手機客戶市占提升、OLED DDIC與SoC等新產品有助部分抵銷下半年壓力，但整體2H催化有限，股價短期可能維持區間整理。"
-        },
-        {
-          "date": "20260807",
-          "broker": "統一證券",
-          "rating": "中立",
-          "target": 622.0,
-          "close": 542.0,
-          "summary": "聯詠2026年獲利表現優於預期，主因本業毛利率明顯回升且業外挹注增加；但後續仍需觀察成本上升是否能順利轉嫁至下游客戶。3Q26營運展望仍優於市場悲觀預期，主要受手機客戶備貨與AI視覺演算需求帶動。惟消費性電子需求偏弱、記憶體及晶圓代工與封測成本持續墊高，預期27年毛利率與成長動能將受壓抑，因此整體看法轉趨保守。"
         },
         {
           "date": "20260806",
@@ -22174,14 +22190,6 @@
         },
         {
           "date": "20260508",
-          "broker": "群益證券",
-          "rating": "Buy",
-          "target": 518.0,
-          "close": 498.0,
-          "summary": "聯詠公司預計在2026年將持續推出多項創新的高階產品，包括OLED TDDI、AI功能的影像視覺晶片和電競螢幕IC，以提升產品競爭力並推動穩健成長。此外，公司在Edge AI與中高階應用市場的布局也將帶來經營成績的支持。儘管零組件供應可能緊迫，聯詠與供應商的穩定合作有助於應對挑戰。"
-        },
-        {
-          "date": "20260508",
           "broker": "永豐金",
           "rating": "買進",
           "target": 610.0,
@@ -22213,12 +22221,12 @@
           "summary": "聯詠公司近期的營運重點在於成本管控的成功及EDGE AI技術的逐步發酵。公司在本年度第一季與第二季的財測結果優於市場預期，特別是EDGE AI技術相關的產品已獲得認可。此外，聯詠的毛利率有所提升，新產品的推出將持續支撐其營收與獲利。儘管記憶體高成本對消費端構成壓力，公司仍對未來展望保持樂觀。"
         },
         {
-          "date": "20260507",
-          "broker": "高盛證券",
-          "rating": "Neutral",
-          "target": 460.0,
-          "close": 453.0,
-          "summary": "聯詠 (3034) 在未來幾季的展望中，公司規劃增加客戶訂單需求以應對成本上升，並透過調整價格及改良產品組合來提高毛利率。雖然二季度的收入指引表現強勁，但由於主要驅動因素來自價格上漲和供應限制，下半年需求能否持續尚未明確。"
+          "date": "20260508",
+          "broker": "群益證券",
+          "rating": "Buy",
+          "target": 518.0,
+          "close": 498.0,
+          "summary": "聯詠公司預計在2026年將持續推出多項創新的高階產品，包括OLED TDDI、AI功能的影像視覺晶片和電競螢幕IC，以提升產品競爭力並推動穩健成長。此外，公司在Edge AI與中高階應用市場的布局也將帶來經營成績的支持。儘管零組件供應可能緊迫，聯詠與供應商的穩定合作有助於應對挑戰。"
         },
         {
           "date": "20260507",
@@ -22227,6 +22235,14 @@
           "target": 414.0,
           "close": 453.0,
           "summary": "聯詠在2026年的財務表現預期穩定增長，主要由於其強勁的供應鏈管理、SoC產品需求提升，以及在IP相機、機器人和無人機領域的AI解決方案。不過，面臨著AI產品市場份額有限以及競爭壓力可能增加的挑戰。"
+        },
+        {
+          "date": "20260507",
+          "broker": "高盛證券",
+          "rating": "Neutral",
+          "target": 460.0,
+          "close": 453.0,
+          "summary": "聯詠 (3034) 在未來幾季的展望中，公司規劃增加客戶訂單需求以應對成本上升，並透過調整價格及改良產品組合來提高毛利率。雖然二季度的收入指引表現強勁，但由於主要驅動因素來自價格上漲和供應限制，下半年需求能否持續尚未明確。"
         },
         {
           "date": "20260507",
@@ -22419,27 +22435,19 @@
           "target": 380.0,
           "close": 365.0,
           "summary": "聯詠(NOVATEK)於2025年第4季度顯露穩健的核心財務狀況，同時調整其2026年目標，以應對因記憶體價格上漲及供應短缺對消費類電子產品需求所造成的影響。公司未來透過聚焦邊緣AI市場及OLED TDDi等新產品來多元化其事業，並相信這些舉措能夠幫助應對市場挑戰並維持成長。"
-        },
-        {
-          "date": "20251205",
-          "broker": "國泰",
-          "rating": "中立",
-          "target": 410.0,
-          "close": 387.0,
-          "summary": "報告指出，由於大尺寸產品需求降溫及匯率因素，預計2025年的營收將下降2.08%。然而，2026年在AI和影像產品的推動下，營收有望增長6.1%。儘管市場競爭激烈、原物料價格上升將對毛利率形成挑戰，AI相關的產品需求上升和對新客戶的拓展仍為未來亮點。長期來看，公司策略著重於技術創新與市場拓展，但因短期內股價評估未顯著便宜，中立投資評等被維持。"
         }
       ],
       "recent_count": 20,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2937
+      "percent_b": 0.3633
     },
     {
       "stock_id": "3035",
       "stock_name": "智原",
-      "close": 173.0,
+      "close": 174.5,
       "max_target": 220.0,
       "max_target_date": "20261028",
       "max_target_broker": "玉山證券",
@@ -22451,7 +22459,7 @@
       "latest_target_rating": "持有-超越同業",
       "latest_target_summary": "智原近年積極布局先進製程與先進封裝，後續成長動能來自成熟製程UTR、ASP提升、高階封裝放量，以及雅特力MCU成長。4Q26預期營收大致持平、毛利率回升至45%，反映產品組合改善。2027年營收目標為雙位數成長，主要看點在2nm NRE、更多先進封裝專案與Cloud AI專案後續認列；但AI/先進製程相關營收目前占比仍低，效益與延續性仍待觀察。",
       "median_target": 205.25,
-      "potential_return": 18.64,
+      "potential_return": 17.62,
       "entries": [
         {
           "date": "20261028",
@@ -22817,14 +22825,14 @@
       "recent_count": 12,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3438
+      "percent_b": 0.3804
     },
     {
       "stock_id": "3036",
       "stock_name": "文曄",
-      "close": 168.5,
+      "close": 174.5,
       "max_target": 270.0,
       "max_target_date": "20261105",
       "max_target_broker": "美林證券",
@@ -22836,7 +22844,7 @@
       "latest_target_rating": "Equal-weight",
       "latest_target_summary": "WT後續成長仍有支撐，主因AI資料中心相關出貨維持強勁，4Q26營收與獲利指引也偏高；但未來1至2年風險升高，包含資料中心建置時程遞延、記憶體循環可能進入後段、終端需求偏弱，以及融資成本走高，可能壓抑估值與獲利動能。",
       "median_target": 246.0,
-      "potential_return": 45.99,
+      "potential_return": 40.97,
       "entries": [
         {
           "date": "20261120",
@@ -23194,14 +23202,14 @@
       "recent_count": 10,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2135
+      "percent_b": 0.3314
     },
     {
       "stock_id": "3037",
       "stock_name": "欣興",
-      "close": 643.0,
+      "close": 710.0,
       "max_target": 1800.0,
       "max_target_date": "20261028",
       "max_target_broker": "瑞銀證券",
@@ -23212,8 +23220,8 @@
       "latest_target_broker": "兆豐",
       "latest_target_rating": "買進",
       "latest_target_summary": "欣興 Q4 營運預期續強，主因高階 ABF 產能持續擴充、原物料報價上揚與產品組合改善。2027 年在光復二廠陸續開出、ABF 產能約增三成，且 AI 晶片載板層數與面積擴大帶動價量齊升下，AI 營收占比可望升至 70% 以上，毛利率與獲利有機會再向上，長期成長動能延續至 2027 年。",
-      "median_target": 1500.0,
-      "potential_return": 133.28,
+      "median_target": 1525.0,
+      "potential_return": 114.79,
       "entries": [
         {
           "date": "20261116",
@@ -24024,17 +24032,17 @@
           "summary": "未來Unimicron的成長預期主要依賴人工智慧加速器（AI accelerators）需求的增加，特別是應用於 ASIC 的需求。AI 市場的增長將大幅提升其 Ajinomoto substrate 營運，進一步推動毛利率與營收成長。該公司計畫通過擴充產能滿足2026-2027年的高需求，其中包括 Kuangfu 和 Yangmei 站的擴建。長期來看，市場對 AI 技術的需求將持續推動這些基本板材的需求增長，進一步提高營收比重和盈利能力。"
         }
       ],
-      "recent_count": 19,
+      "recent_count": 18,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.279
+      "percent_b": 0.4179
     },
     {
       "stock_id": "3044",
       "stock_name": "健鼎",
-      "close": 497.0,
+      "close": 508.0,
       "max_target": 730.0,
       "max_target_date": "20261111",
       "max_target_broker": "摩根大通證券",
@@ -24045,8 +24053,8 @@
       "latest_target_broker": "宏遠證券",
       "latest_target_rating": "買進",
       "latest_target_summary": "健鼎未來成長動能主要來自一般型伺服器、AI伺服器與記憶體模組需求持續強勁，帶動PCB產能與產品規格升級。2027年起平台升級至PCIe Gen6，板層數與CCL規格同步提升，且越南新廠逐步貢獻，有助營運維持成長。",
-      "median_target": 667.0,
-      "potential_return": 34.21,
+      "median_target": 680.0,
+      "potential_return": 33.86,
       "entries": [
         {
           "date": "20261118",
@@ -24313,12 +24321,12 @@
           "summary": "健鼎在2025年第3季的營收表現超出預期，主要受到了伺服器板和手機板的需求推動。儘管整體經濟環境可能面臨挑戰，公司仍致力於提升產品組合優化和收益穩健增長。預計未來在記憶體和伺服器需求增長下，公司將持續穩步發展，並在越南廠的擴張計劃進行中提供額外支持。公司以調整訂單條件和控制成本為策略，以在不穩定的市場中保持競爭力。"
         }
       ],
-      "recent_count": 8,
+      "recent_count": 7,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.6092
+      "percent_b": 0.7012
     },
     {
       "stock_id": "3045",
@@ -24389,19 +24397,19 @@
       "recent_count": 2,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1512
+      "percent_b": 0.1833
     },
     {
       "stock_id": "3048",
       "stock_name": "益登",
       "market": "上市",
       "has_target_price": false,
-      "close": 38.95,
-      "close_date": "20261127",
+      "close": 40.65,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2626,
+      "percent_b": 0.3761,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -25367,7 +25375,7 @@
     {
       "stock_id": "3189",
       "stock_name": "景碩",
-      "close": 530.0,
+      "close": 579.0,
       "max_target": 1580.0,
       "max_target_date": "20261030",
       "max_target_broker": "大和",
@@ -25379,7 +25387,7 @@
       "latest_target_rating": "BUY",
       "latest_target_summary": "景碩未來成長動能主要來自高階ABF載板需求持續強勁，現有產能接近滿載，且2027年中新增產能將鎖定GPU等高階產品，並爭取多家AI相關客戶訂單。隨台廠高階載板技術成熟、日系產能偏緊，以及原物料T-glass供應趨緩，營運與獲利有望維持高成長，且未來三年毛利率仍有逐年提升空間。",
       "median_target": 1300.0,
-      "potential_return": 145.28,
+      "potential_return": 124.53,
       "entries": [
         {
           "date": "20261125",
@@ -25769,9 +25777,9 @@
       "recent_count": 17,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2446
+      "percent_b": 0.346
     },
     {
       "stock_id": "3211",
@@ -26676,9 +26684,9 @@
       "recent_count": 22,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.4831
+      "percent_b": 0.5102
     },
     {
       "stock_id": "3260",
@@ -26975,10 +26983,10 @@
       "stock_name": "弘憶股",
       "market": "上市",
       "has_target_price": false,
-      "close": 34.05,
-      "close_date": "20261127",
+      "close": 35.7,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1915,
+      "percent_b": 0.2928,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -27431,7 +27439,7 @@
     {
       "stock_id": "3376",
       "stock_name": "新日興",
-      "close": 85.5,
+      "close": 89.5,
       "max_target": 203.0,
       "max_target_date": "20260922",
       "max_target_broker": "群益證券",
@@ -27443,7 +27451,7 @@
       "latest_target_rating": "持有-超越同業",
       "latest_target_summary": "未來幾季營運重點在折疊機與消費性零組件需求回溫，但短期仍受通路高庫存、終端售價上升與開案費用墊高影響，毛利率與獲利承壓。折疊機雖已量產且長線市場仍成長，但認列模式與出貨節奏不如先前預期，貢獻時間點可能延後至2027年初，整體評等因此下修。",
       "median_target": 163.5,
-      "potential_return": 91.23,
+      "potential_return": 82.68,
       "entries": [
         {
           "date": "20261106",
@@ -27585,9 +27593,9 @@
       "recent_count": 2,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2081
+      "percent_b": 0.2697
     },
     {
       "stock_id": "3413",
@@ -27762,14 +27770,14 @@
       "recent_count": 4,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2489
+      "percent_b": 0.2678
     },
     {
       "stock_id": "3443",
       "stock_name": "創意",
-      "close": 5390.0,
+      "close": 5595.0,
       "max_target": 12000.0,
       "max_target_date": "20260922",
       "max_target_broker": "ALETHEIA",
@@ -27781,7 +27789,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "GUC 10月獲利與營收表現皆符合季度進度，且獲利認列通常集中在季末，因此第4季每股盈餘達標機率高。文件對未來12個月維持正向看法，主要反映營運動能續強、股價仍有上行空間，且目標價高於現價。",
       "median_target": 9000.0,
-      "potential_return": 66.98,
+      "potential_return": 60.86,
       "entries": [
         {
           "date": "20261116",
@@ -28603,14 +28611,14 @@
       "recent_count": 26,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1369
+      "percent_b": 0.2202
     },
     {
       "stock_id": "3450",
       "stock_name": "聯鈞",
-      "close": 292.0,
+      "close": 302.5,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -28644,14 +28652,14 @@
       "recent_count": 0,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2473
+      "percent_b": 0.3196
     },
     {
       "stock_id": "3481",
       "stock_name": "群創",
-      "close": 32.8,
+      "close": 35.45,
       "max_target": 28.8,
       "max_target_date": "20261113",
       "max_target_broker": "瑞銀證券",
@@ -28663,7 +28671,7 @@
       "latest_target_rating": "Sell",
       "latest_target_summary": "短期來看，Q4營收與非顯示業務動能偏弱，主因終端需求疲軟、客戶庫存控管與面板價格走勢較弱，且NB需求受記憶體成本上升壓抑。展望2027年，TV面板出貨相對韌性較高，價格有機會在供需與材料成本變化下回升，但需求不確定性、產能利用率調整與半導體業務貢獻有限，將限制整體改善幅度。",
       "median_target": 27.4,
-      "potential_return": -16.46,
+      "potential_return": -22.71,
       "entries": [
         {
           "date": "20261113",
@@ -28885,9 +28893,9 @@
       "recent_count": 4,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.21
+      "percent_b": 0.384
     },
     {
       "stock_id": "3529",
@@ -29783,9 +29791,9 @@
       "recent_count": 25,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2677
+      "percent_b": 0.2891
     },
     {
       "stock_id": "3548",
@@ -29847,7 +29855,7 @@
     {
       "stock_id": "3583",
       "stock_name": "辛耘",
-      "close": 409.5,
+      "close": 432.0,
       "max_target": 934.0,
       "max_target_date": "20260902",
       "max_target_broker": "玉山證券",
@@ -29859,7 +29867,7 @@
       "latest_target_rating": "逢低買進",
       "latest_target_summary": "2026年營運重心持續由代理轉向自製設備與晶圓再生，1H26製造營收占比已過半，帶動獲利結構改善。雖代理營收因交易模式改變而下滑，使全年營收成長有限，但設備訂單能見度高、晶圓再生擴產與高毛利產品比重提升，預期EPS成長將明顯快於營收。",
       "median_target": 917.0,
-      "potential_return": 123.93,
+      "potential_return": 112.27,
       "entries": [
         {
           "date": "20260908",
@@ -29937,27 +29945,35 @@
       "recent_count": 2,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2636
+      "percent_b": 0.3728
     },
     {
       "stock_id": "3653",
       "stock_name": "健策",
-      "close": 4585.0,
+      "close": 5210.0,
       "max_target": 10120.0,
       "max_target_date": "20261111",
       "max_target_broker": "凱基證券",
       "max_target_rating": "增加持股",
       "max_target_summary": "健策3Q26獲利大致符合預期，毛利率維持高檔，未來幾季營收可望受伺服器均熱片、GPU可拆式上蓋與雙上蓋需求帶動持續成長。2027年起，Rubin/Rubin Ultra、AMD MI450，以及Intel CPU Socket/托架與光引擎機構件等多重成長動能啟動，帶動營收、毛利率與獲利率擴張，獲利成長趨勢延續至2028年。",
-      "latest_target": 5250.0,
+      "latest_target": 7500.0,
       "latest_target_date": "20261127",
-      "latest_target_broker": "群益證券",
-      "latest_target_rating": "TRADING BUY",
-      "latest_target_summary": "健策未來成長動能主要來自晶片封裝尺寸放大，帶動Stiffener與Lid生產難度提升並推升單價；Rubin晶片均熱片改為一片式設計，單價較前代增加約6成，也是2026年成長主因之一。下一代GPU若採三件式Lid，因精密加工門檻更高，產品單價仍有進一步上升空間，帶動散熱產品持續擴張。",
-      "median_target": 9100.0,
-      "potential_return": 98.47,
+      "latest_target_broker": "台新投顧",
+      "latest_target_rating": "BUY",
+      "latest_target_summary": "健策未來成長動能主要來自散熱產品升級與新品放量。3Q26毛利率優於預期，反映產品組合持續優化；三件式 Removable Lid 預計2027年量產，若導入GPU與部分ASIC客戶，ASP與獲利貢獻可望提升。加上產能擴充逐步到位，未來2至3年營運展望偏正向。",
+      "median_target": 8800.0,
+      "potential_return": 68.91,
       "entries": [
+        {
+          "date": "20261127",
+          "broker": "台新投顧",
+          "rating": "BUY",
+          "target": 7500.0,
+          "close": 4885.0,
+          "summary": "健策未來成長動能主要來自散熱產品升級與新品放量。3Q26毛利率優於預期，反映產品組合持續優化；三件式 Removable Lid 預計2027年量產，若導入GPU與部分ASIC客戶，ASP與獲利貢獻可望提升。加上產能擴充逐步到位，未來2至3年營運展望偏正向。"
+        },
         {
           "date": "20261127",
           "broker": "群益證券",
@@ -30381,35 +30397,19 @@
           "target": 4335.0,
           "close": 2950.0,
           "summary": "Jentech預計在2025-2027年期間看到淨利年復合成長率達78.4%，收入成長由熱傳解決方案規格升級驅動。由於下一代AI芯片的熱設計功率持續上升，引發冷卻方案的持續升級，進一步推動市場擴張。公司憑藉其在全球熱傳解決方案中的領導地位，預計將超越市場增長，並透過業務擴展和新產品組合提升來達成營收增長。"
-        },
-        {
-          "date": "20251205",
-          "broker": "里昂證券",
-          "rating": "HIGH CONVICTION OUTPERFORM",
-          "target": 4230.0,
-          "close": 3060.0,
-          "summary": ""
-        },
-        {
-          "date": "20251205",
-          "broker": "里昂證券",
-          "rating": "HIGH CONVICTION OUTPERFORM",
-          "target": 4230.0,
-          "close": 3060.0,
-          "summary": ""
         }
       ],
-      "recent_count": 20,
+      "recent_count": 21,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.306
+      "percent_b": 0.4987
     },
     {
       "stock_id": "3661",
       "stock_name": "世芯-KY",
-      "close": 3735.0,
+      "close": 3950.0,
       "max_target": 6850.0,
       "max_target_date": "20261109",
       "max_target_broker": "統一證券",
@@ -30421,7 +30421,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "世芯-KY 2026年營運可望受北美CSP客戶N3 AI加速器量產明顯推升，2027年再由美系新客戶約10億美元專案自2Q27起貢獻，帶動營收與獲利續增。中長期則由N2 AI加速器於2028年進入量產接棒成長。惟量產占比提高可能壓抑毛利率，且CSP自研能力提升、供應鏈與研發人力瓶頸，將影響長期估值與擴張速度。",
       "median_target": 5000.0,
-      "potential_return": 33.87,
+      "potential_return": 26.58,
       "entries": [
         {
           "date": "20261113",
@@ -31107,9 +31107,9 @@
       "recent_count": 22,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.682
+      "percent_b": 0.8284
     },
     {
       "stock_id": "3663",
@@ -31138,7 +31138,7 @@
     {
       "stock_id": "3665",
       "stock_name": "貿聯-KY",
-      "close": 1790.0,
+      "close": 1825.0,
       "max_target": 3955.0,
       "max_target_date": "20261113",
       "max_target_broker": "野村證券",
@@ -31150,7 +31150,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "AI需求持續成長帶動資訊科技與資料傳輸營收快速提升，HPC業務占比增加，加上Interplex併入後對營收貢獻放大，整體獲利維持成長趨勢。車用與電器領域回溫、產能利用率回升，也有助毛利率改善；短期4Q26營收可望續增，2026年整體營收與獲利皆維持高成長。",
       "median_target": 2950.0,
-      "potential_return": 64.8,
+      "potential_return": 61.64,
       "entries": [
         {
           "date": "20261124",
@@ -32132,9 +32132,9 @@
       "recent_count": 45,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 1.092
+      "percent_b": 1.0934
     },
     {
       "stock_id": "3693",
@@ -32163,7 +32163,7 @@
     {
       "stock_id": "3702",
       "stock_name": "大聯大",
-      "close": 78.3,
+      "close": 80.3,
       "max_target": 100.0,
       "max_target_date": "20261118",
       "max_target_broker": "兆豐",
@@ -32175,7 +32175,7 @@
       "latest_target_rating": "Equal-weight",
       "latest_target_summary": "大聯大近年受AI伺服器與記憶體漲價帶動，短期營運仍具韌性，但未來幾季到2027/28面臨成長動能見頂、記憶體循環、終端需求偏弱與資金成本上升等壓力。雖然2026年獲利預估大幅上修，但2027/28年預估獲利與EPS轉為下修，股價可能持續承壓，除非後續需求與政策不確定性進一步釐清。",
       "median_target": 90.0,
-      "potential_return": 14.94,
+      "potential_return": 12.08,
       "entries": [
         {
           "date": "20261120",
@@ -32373,14 +32373,14 @@
       "recent_count": 5,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2437
+      "percent_b": 0.3079
     },
     {
       "stock_id": "3711",
       "stock_name": "日月光投控",
-      "close": 514.0,
+      "close": 563.0,
       "max_target": 1050.0,
       "max_target_date": "20261029",
       "max_target_broker": "凱基證券",
@@ -32392,7 +32392,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "日月光投控未來成長動能主要來自AI與HPC帶動的先進封測與測試需求，LEAP營收目標預期大幅提升，Full Process先進封裝與CPO亦將放量。高階產能裝機進度快於原先預期，加上通用市場與EMS業務仍有成長空間，2027年毛利率可望逐季走高，整體營收與獲利動能延續向上。",
       "median_target": 853.5,
-      "potential_return": 66.05,
+      "potential_return": 51.6,
       "entries": [
         {
           "date": "20261124",
@@ -33182,14 +33182,14 @@
       "recent_count": 24,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3172
+      "percent_b": 0.574
     },
     {
       "stock_id": "3715",
       "stock_name": "定穎投控",
-      "close": 139.5,
+      "close": 153.0,
       "max_target": 170.0,
       "max_target_date": "20261112",
       "max_target_broker": "康和證券",
@@ -33201,7 +33201,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "定穎投控營運已走出谷底，3Q26因產品組合優化與漲價效益帶動，毛利率明顯回升，4Q26動能可望延續。未來成長主軸在泰國廠AI Server高階板量產放量，預計1Q27達滿載並損益兩平；同時AI、DDR5與高階車用需求同步增溫，2027年營運有望跳躍式成長。",
       "median_target": 160.0,
-      "potential_return": 14.7,
+      "potential_return": 4.58,
       "entries": [
         {
           "date": "20261112",
@@ -33391,14 +33391,14 @@
       "recent_count": 8,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.7548
+      "percent_b": 0.9383
     },
     {
       "stock_id": "4576",
       "stock_name": "大銀微系統",
-      "close": 174.0,
+      "close": 191.0,
       "max_target": 280.0,
       "max_target_date": "20261112",
       "max_target_broker": "第一金證券",
@@ -33410,7 +33410,7 @@
       "latest_target_rating": "增加持股",
       "latest_target_summary": "大銀微系統受惠半導體設備擴充與供應鏈在地化，3Q26營收年增77%，高階定位平台出貨提升帶動毛利率與營益率明顯改善。後續成長動能來自精密力量控制、先進封裝與矽光子檢測等高附加價值應用，且訂單能見度已延伸至2H27。配合台中擴產與區域化布局，2027年營收可望維持高成長。",
       "median_target": 252.0,
-      "potential_return": 44.83,
+      "potential_return": 31.94,
       "entries": [
         {
           "date": "20261116",
@@ -33536,14 +33536,14 @@
       "recent_count": 5,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.394
+      "percent_b": 0.6854
     },
     {
       "stock_id": "4749",
       "stock_name": "新應材",
-      "close": 587.0,
+      "close": 645.0,
       "max_target": 1680.0,
       "max_target_date": "20261012",
       "max_target_broker": "野村證券",
@@ -33554,8 +33554,8 @@
       "latest_target_broker": "元大投顧",
       "latest_target_rating": "買進",
       "latest_target_summary": "新應材未來成長動能主要來自 N2 放量、高雄二期投產與產品組合持續往半導體材料傾斜，帶動 2027 年營收與獲利明顯增長。顯示器材料持續收縮，但半導體材料需求擴大、稼動率提升與自製合成產能開出，可望改善毛利與營運槓桿。中長期則以光阻、先進封裝與上游原料自主開發，延續成長動能。",
-      "median_target": 850.0,
-      "potential_return": 44.8,
+      "median_target": 825.0,
+      "potential_return": 27.91,
       "entries": [
         {
           "date": "20261124",
@@ -33774,12 +33774,12 @@
           "summary": "未來幾年，公司計畫透過加強在半導體和先進封裝材料研發來增強其市場競爭力。隨著未來2奈米技術的導入，營運預計將獲得強勁的動能，尤其在先進製程和封裝的推進上。顯示器材料業相對疲弱，而半導體材料的持續貢獻將是公司的主要收入來源。有鑑於此，公司對2027年的營運展現的增長潛力持樂觀態度。"
         }
       ],
-      "recent_count": 7,
+      "recent_count": 6,
       "market": "上櫃",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2127
+      "percent_b": 0.5389
     },
     {
       "stock_id": "4908",
@@ -33808,7 +33808,7 @@
     {
       "stock_id": "4919",
       "stock_name": "新唐",
-      "close": 90.3,
+      "close": 92.1,
       "max_target": 140.0,
       "max_target_date": "20261102",
       "max_target_broker": "玉山證券",
@@ -33820,7 +33820,7 @@
       "latest_target_rating": "中立",
       "latest_target_summary": "4Q26展望保守，營收預估續季減，主因BM-IC與BMC雖仍為動能，但產能不足與供應鏈成本上升壓抑表現。2027年BMC將新增CSP與新創客戶，且日本子公司出售若順利完成，可減少虧損認列並改善產能結構，為營運帶來轉機；但PC與消費性產品連動度高、記憶體缺料漲價及產能緊缺，仍限制成長幅度。",
       "median_target": 140.0,
-      "potential_return": 55.04,
+      "potential_return": 52.01,
       "entries": [
         {
           "date": "20261102",
@@ -33882,14 +33882,14 @@
       "recent_count": 1,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3026
+      "percent_b": 0.3509
     },
     {
       "stock_id": "4958",
       "stock_name": "臻鼎-KY",
-      "close": 355.5,
+      "close": 381.0,
       "max_target": 1070.0,
       "max_target_date": "20261110",
       "max_target_broker": "高盛證券",
@@ -33901,7 +33901,7 @@
       "latest_target_rating": "BUY",
       "latest_target_summary": "臻鼎-KY未來成長動能來自AI業務佔比快速提升、光模組與AI伺服器出貨放量，以及傳統智慧手機旺季帶動稼動率回升。公司目標至2028年AI相關業務占比達45%至50%，並持續擴充新產能，帶動毛利率與營益率走高；但短期獲利仍可能受非營業損失與匯損影響。",
       "median_target": 730.0,
-      "potential_return": 105.34,
+      "potential_return": 91.6,
       "entries": [
         {
           "date": "20261111",
@@ -34363,14 +34363,14 @@
       "recent_count": 15,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2505
+      "percent_b": 0.3904
     },
     {
       "stock_id": "4961",
       "stock_name": "天鈺",
-      "close": 172.0,
+      "close": 175.0,
       "max_target": 201.0,
       "max_target_date": "20260915",
       "max_target_broker": "玉山證券",
@@ -34382,7 +34382,7 @@
       "latest_target_rating": "中立",
       "latest_target_summary": "天鈺下半年營運優於上半年，主因產品組合持續優化、三大產品線動能增強與新品量產帶動。Mobile IC、電源管理IC與其他相關半導體市佔率擴大，推升營收與毛利率回升；同時公司積極把產品往車用、工控、伺服器與邊緣AI等高附加價值應用延伸，後續成長動能可望延續。",
       "median_target": 198.0,
-      "potential_return": 15.12,
+      "potential_return": 13.14,
       "entries": [
         {
           "date": "20261111",
@@ -34452,9 +34452,9 @@
       "recent_count": 2,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3882
+      "percent_b": 0.5171
     },
     {
       "stock_id": "4966",
@@ -34951,8 +34951,8 @@
       "latest_target_broker": "群益證券",
       "latest_target_rating": "Buy",
       "latest_target_summary": "華星光未來成長主軸明確，800G ZR模組已進入量產，後續將帶動營收快速放大；同時CW Laser後段代工受惠於Epi供貨改善與AI Scale-out需求，營運動能延續。2027年更可望受800G ZR全面放量、NPO模組放量與EML後段代工擴大帶動，營收與獲利維持高成長，整體成長趨勢可望延續至2028年。",
-      "median_target": 680.0,
-      "potential_return": 152.32,
+      "median_target": 400.0,
+      "potential_return": 48.42,
       "entries": [
         {
           "date": "20261124",
@@ -35067,7 +35067,7 @@
           "summary": "未來幾年，光通訊技術的發展將持續推動市場成長，尤其在光通訊400G和800G產品的應用上可望大幅增加。華星光預期在2025至2026年間，受光纖技術從2.5G升級至10G以及矽光計畫進展的影響，將加速高階產品的部署。此轉變不僅促進了其產品組合和供應能力的提升，還使其能夠保持在科研和市場上的競爭力。全球對於高速數據傳輸需求的持續增長，尤其是在大型數據中心對高性能網絡設備的需求，將刺激產業的持續升溫。"
         }
       ],
-      "recent_count": 9,
+      "recent_count": 6,
       "market": "上櫃",
       "has_target_price": true,
       "close_date": "20261127",
@@ -35846,7 +35846,7 @@
     {
       "stock_id": "5388",
       "stock_name": "中磊",
-      "close": 68.2,
+      "close": 70.0,
       "max_target": 87.0,
       "max_target_date": "20260924",
       "max_target_broker": "玉山證券",
@@ -35858,7 +35858,7 @@
       "latest_target_rating": "增加持股",
       "latest_target_summary": "中磊未來成長動能主要來自網通規格升級與產品放量，包含10G PON、Wi?Fi 7、DOCSIS 4.0及5G FWA。短期2Q26營收已明顯成長，但記憶體漲價壓縮毛利；未來兩年若Broadband CPE、DAA與Enterprise產品依序放量，營收與獲利可望續增，但2027年記憶體供需仍偏緊，將持續影響成本與評價。",
       "median_target": 87.0,
-      "potential_return": 27.57,
+      "potential_return": 24.29,
       "entries": [
         {
           "date": "20260924",
@@ -36088,9 +36088,9 @@
       "recent_count": 1,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.399
+      "percent_b": 0.6107
     },
     {
       "stock_id": "5439",
@@ -36354,7 +36354,7 @@
     {
       "stock_id": "6139",
       "stock_name": "亞翔",
-      "close": 598.0,
+      "close": 625.0,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -36436,9 +36436,9 @@
       "recent_count": 0,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.5259
+      "percent_b": 0.7704
     },
     {
       "stock_id": "6147",
@@ -36679,8 +36679,8 @@
       "latest_target_broker": "高盛證券",
       "latest_target_rating": "Buy",
       "latest_target_summary": "未來成長動能主要來自CoWoS擴產、面板級封裝內容價值提升，以及新CPO產品線放量；4Q26營收仍受CoWoS相關需求支撐，雖毛利率因產品組合與新產品初期出貨承壓，但隨新產品規模擴大，2027年後毛利率有望回升。",
-      "median_target": 1680.0,
-      "potential_return": 142.42,
+      "median_target": 1640.0,
+      "potential_return": 136.65,
       "entries": [
         {
           "date": "20261112",
@@ -36939,7 +36939,7 @@
           "summary": "這份報告探討了一家公司未來幾年的成長潛力，尤其在先進封裝市場中的位置。公司預計持續增強其產品線，包括CoWoS、Flip Chip和CPO產品，期望在2026年達到多元化成長。未來幾年, 雖會面臨一些季節性挑戰，公司長期承諾於技術升級與市場布局，以確保持續增長。"
         }
       ],
-      "recent_count": 9,
+      "recent_count": 8,
       "market": "上櫃",
       "has_target_price": true,
       "close_date": "20261127",
@@ -36949,7 +36949,7 @@
     {
       "stock_id": "6191",
       "stock_name": "精成科",
-      "close": 73.0,
+      "close": 72.3,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -36983,14 +36983,14 @@
       "recent_count": 0,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3425
+      "percent_b": 0.3303
     },
     {
       "stock_id": "6196",
       "stock_name": "帆宣",
-      "close": 338.5,
+      "close": 366.5,
       "max_target": 830.0,
       "max_target_date": "20261008",
       "max_target_broker": "元大投顧",
@@ -37002,7 +37002,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "帆宣未來成長動能主要來自廠務工程與先進封裝/設備需求持續擴張，手中訂單創高可支撐未來二年營運維持高檔。隨台灣與美國建廠進度推進、年底入帳高峰到來，以及營收規模擴大帶動槓桿效益，後續獲利有望續增；但3Q26毛利率下滑、費用與稅率偏高，使短期獲利表現低於預期。",
       "median_target": 705.0,
-      "potential_return": 108.27,
+      "potential_return": 92.36,
       "entries": [
         {
           "date": "20261110",
@@ -37128,19 +37128,19 @@
       "recent_count": 2,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2748
+      "percent_b": 0.3852
     },
     {
       "stock_id": "6205",
       "stock_name": "詮欣",
       "market": "上市",
       "has_target_price": false,
-      "close": 47.6,
-      "close_date": "20261127",
+      "close": 50.0,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1809,
+      "percent_b": 0.3056,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -37159,7 +37159,7 @@
     {
       "stock_id": "6213",
       "stock_name": "聯茂",
-      "close": 429.0,
+      "close": 447.0,
       "max_target": 1465.0,
       "max_target_date": "20261106",
       "max_target_broker": "野村證券",
@@ -37171,7 +37171,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "聯茂受惠於CCL上行循環與AI基礎建設擴張，未來成長動能來自一般伺服器換機、AI伺服器與交換器升級，以及M9/M10等高階材料導入。產能擴充與產品組合升級有助放大ASP與毛利，但一般伺服器占比仍高，需求受AI投資排擠而存在波動，且高階材料量產時點與爬坡速度仍具不確定性。",
       "median_target": 835.0,
-      "potential_return": 94.64,
+      "potential_return": 86.8,
       "entries": [
         {
           "date": "20261123",
@@ -37521,9 +37521,9 @@
       "recent_count": 20,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2685
+      "percent_b": 0.3284
     },
     {
       "stock_id": "6223",
@@ -37534,14 +37534,30 @@
       "max_target_broker": "高盛證券",
       "max_target_rating": "Buy",
       "max_target_summary": "旺矽後續成長動能主要來自AI相關需求持續強勁，帶動VPC與MEMS探針卡出貨與產品組合優化，推升毛利率。4Q26可望延續成長，且2027年在MEMS產能擴充、US CPU客戶市占提升、每卡針數增加與新業務機會帶動下，營收與獲利仍有向上空間。",
-      "latest_target": 5500.0,
-      "latest_target_date": "20261126",
-      "latest_target_broker": "花旗美邦證券",
-      "latest_target_rating": "Buy/High Risk",
-      "latest_target_summary": "旺矽未來數季展望偏正向，主因探針卡需求維持強勁，產能擴張可望延續至明年。MEMS探針卡成長動能來自 CPU、ASIC 與網通需求，CPO 也預計自 2027 年開始出貨、2028 年貢獻提升。公司客戶分散，受 AI 需求放緩影響相對有限；若接單與產能持續優於預期，成長與毛利率仍有上修空間。",
+      "latest_target": 6850.0,
+      "latest_target_date": "20261130",
+      "latest_target_broker": "美林證券",
+      "latest_target_rating": "BUY",
+      "latest_target_summary": "未來成長動能主要來自高效能運算與AI帶動的探針卡需求，以及晶圓測試時間拉長，將推升高階探針卡用量。公司已上調VPC/MEMS產能規劃，且在AI ASIC探針卡維持市占優勢；垂直整合與關鍵零組件內製化也有助於提升毛利結構與產品組合。",
       "median_target": 6850.0,
       "potential_return": 74.3,
       "entries": [
+        {
+          "date": "20261130",
+          "broker": "美林證券",
+          "rating": "BUY",
+          "target": 6850.0,
+          "close": 4320.0,
+          "summary": "未來成長動能主要來自高效能運算與AI帶動的探針卡需求，以及晶圓測試時間拉長，將推升高階探針卡用量。公司已上調VPC/MEMS產能規劃，且在AI ASIC探針卡維持市占優勢；垂直整合與關鍵零組件內製化也有助於提升毛利結構與產品組合。"
+        },
+        {
+          "date": "20261130",
+          "broker": "美林證券",
+          "rating": "BUY",
+          "target": 6850.0,
+          "close": 4320.0,
+          "summary": "未來成長動能主要來自高效能運算與AI帶動的探針卡需求，以及晶圓測試時間拉長，將推升高階探針卡用量。公司已上調VPC/MEMS產能規劃，且在AI ASIC探針卡維持市占優勢；垂直整合與關鍵零組件內製化也有助於提升毛利結構與產品組合。"
+        },
         {
           "date": "20261126",
           "broker": "花旗美邦證券",
@@ -37616,22 +37632,6 @@
         },
         {
           "date": "20261116",
-          "broker": "美林證券",
-          "rating": "BUY",
-          "target": 6850.0,
-          "close": 4305.0,
-          "summary": "未來成長動能主要來自HPC/AI、網通與ASIC專案，2027年ASIC業務動能可望延續全年，遊戲GPU則在下半年貢獻更明顯。產品組合持續優化，加上內部PCB生產帶動的成本與毛利改善，整體獲利與市場占有率有望維持強勢。另有微凸塊、MEMS與CPO設備等新技術與新業務逐步發酵，支撐中長期成長。"
-        },
-        {
-          "date": "20261116",
-          "broker": "美林證券",
-          "rating": "BUY",
-          "target": 6850.0,
-          "close": 4305.0,
-          "summary": "未來成長動能主要來自HPC/AI、網通與ASIC專案，2027年ASIC業務動能可望延續全年，遊戲GPU則在下半年貢獻更明顯。產品組合持續優化，加上內部PCB生產帶動的成本與毛利改善，整體獲利與市場占有率有望維持強勢。另有微凸塊、MEMS與CPO設備等新技術與新業務逐步發酵，支撐中長期成長。"
-        },
-        {
-          "date": "20261116",
           "broker": "大和",
           "rating": "Buy",
           "target": 5625.0,
@@ -37677,6 +37677,22 @@
           "target": 5800.0,
           "close": 4305.0,
           "summary": "旺矽受ASIC與AI/HPC需求帶動，3Q26營收與毛利率明顯優於預期，4Q26仍預期維持成長。展望2027年，營收可望年增至少50%，毛利率維持60%以上，但2028年起因AI循環不確定性增加，成長動能與估值倍數皆趨保守；同時探針卡產能仍偏緊，擴產進度將是後續關鍵。"
+        },
+        {
+          "date": "20261116",
+          "broker": "美林證券",
+          "rating": "BUY",
+          "target": 6850.0,
+          "close": 4305.0,
+          "summary": "未來成長動能主要來自HPC/AI、網通與ASIC專案，2027年ASIC業務動能可望延續全年，遊戲GPU則在下半年貢獻更明顯。產品組合持續優化，加上內部PCB生產帶動的成本與毛利改善，整體獲利與市場占有率有望維持強勢。另有微凸塊、MEMS與CPO設備等新技術與新業務逐步發酵，支撐中長期成長。"
+        },
+        {
+          "date": "20261116",
+          "broker": "美林證券",
+          "rating": "BUY",
+          "target": 6850.0,
+          "close": 4305.0,
+          "summary": "未來成長動能主要來自HPC/AI、網通與ASIC專案，2027年ASIC業務動能可望延續全年，遊戲GPU則在下半年貢獻更明顯。產品組合持續優化，加上內部PCB生產帶動的成本與毛利改善，整體獲利與市場占有率有望維持強勢。另有微凸塊、MEMS與CPO設備等新技術與新業務逐步發酵，支撐中長期成長。"
         },
         {
           "date": "20261112",
@@ -38087,7 +38103,7 @@
           "summary": "旺矽科技在探針卡產業持續保持強勁成長。未來受惠於AI ASIC需求，營收預計保持高增速。2026年MEMS探針卡產能將大幅提升，並透過光電測試大幅擴展中長期布局，迎接市場需求的大量釋放。"
         }
       ],
-      "recent_count": 27,
+      "recent_count": 29,
       "market": "上櫃",
       "has_target_price": true,
       "close_date": "20261127",
@@ -38099,10 +38115,10 @@
       "stock_name": "尼得科超眾",
       "market": "上市",
       "has_target_price": false,
-      "close": 77.6,
-      "close_date": "20261127",
+      "close": 84.1,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1668,
+      "percent_b": 0.3669,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -38121,7 +38137,7 @@
     {
       "stock_id": "6239",
       "stock_name": "力成",
-      "close": 206.5,
+      "close": 216.5,
       "max_target": 500.0,
       "max_target_date": "20261027",
       "max_target_broker": "美林證券",
@@ -38133,7 +38149,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "力成3Q26獲利略優預期，主因產品組合轉佳與封測報價上調，且封測稼動率維持滿載，4Q26仍有再調價空間，營收與毛利率可望同步成長。中期來看，2027年成長動能將以邏輯產品線為主，FoPLP進度維持，且大尺寸晶片封裝已取得AI應用晶片與CSP相關訂單；記憶體市場則維持供需偏緊、反轉機率低，整體獲利有望持續走升。",
       "median_target": 325.0,
-      "potential_return": 57.38,
+      "potential_return": 50.12,
       "entries": [
         {
           "date": "20261028",
@@ -38627,9 +38643,9 @@
       "recent_count": 11,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2679
+      "percent_b": 0.4021
     },
     {
       "stock_id": "6274",
@@ -39131,7 +39147,7 @@
     {
       "stock_id": "6285",
       "stock_name": "啟碁",
-      "close": 193.0,
+      "close": 216.0,
       "max_target": 380.0,
       "max_target_date": "20261016",
       "max_target_broker": "高盛證券",
@@ -39143,7 +39159,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "啟碁未來成長主軸在 800G 交換器、Wi-Fi 7 升級、低軌衛星終端與歐洲 5G FWA 新案；其中 800G 交換器將成為 2027 年最主要成長動能，並帶動企業網通放大。越南產能持續擴充、F5 新廠預計 2026 年底完工，將支撐出貨成長。不過零組件漲價轉嫁仍有時間差，加上備料與營運週轉推升利息費用，限制獲利轉化幅度。",
       "median_target": 223.5,
-      "potential_return": 15.8,
+      "potential_return": 3.47,
       "entries": [
         {
           "date": "20261113",
@@ -39541,9 +39557,9 @@
       "recent_count": 14,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.5042
+      "percent_b": 0.9303
     },
     {
       "stock_id": "6290",
@@ -39581,7 +39597,7 @@
     {
       "stock_id": "6438",
       "stock_name": "迅得",
-      "close": 134.5,
+      "close": 142.0,
       "max_target": 220.0,
       "max_target_date": "20261013",
       "max_target_broker": "元富證券投顧",
@@ -39593,7 +39609,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "迅得受惠AI帶動PCB與半導體客戶擴產，接單出貨比大於2、交期約6個月，1H27營運成長無虞。2027年海外歐、美、日、新加坡客戶需求可望推升營收占比，且中國PCB、HDI、mSAP與IC載板擴廠有助毛利率向上。若外包產能與新協力基地順利支撐交期，後續營運動能仍偏正向。",
       "median_target": 165.0,
-      "potential_return": 22.68,
+      "potential_return": 16.2,
       "entries": [
         {
           "date": "20261124",
@@ -39647,14 +39663,14 @@
       "recent_count": 3,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3673
+      "percent_b": 0.6225
     },
     {
       "stock_id": "6442",
       "stock_name": "光聖",
-      "close": 980.0,
+      "close": 1040.0,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -39728,19 +39744,19 @@
       "recent_count": 0,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2743
+      "percent_b": 0.4306
     },
     {
       "stock_id": "6451",
       "stock_name": "訊芯-KY",
       "market": "上市",
       "has_target_price": false,
-      "close": 201.0,
-      "close_date": "20261127",
+      "close": 212.5,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1868,
+      "percent_b": 0.2621,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -40809,20 +40825,44 @@
     {
       "stock_id": "6515",
       "stock_name": "穎崴",
-      "close": 3290.0,
+      "close": 3615.0,
       "max_target": 12000.0,
       "max_target_date": "20260907",
       "max_target_broker": "摩根士丹利證券",
       "max_target_rating": "Overweight",
       "max_target_summary": "穎崴 3Q26 營收動能強勁，8月營收優於預期，主因 AI GPU、ASIC、CPU 相關 socket 產能持續爬升。若9月持平，3Q26 營收可望季增約42%，且在未完成訂單支撐下，4Q仍有機會續增。不過，MEMS比重上升與新產能折舊增加，可能壓抑近期毛利率表現。",
-      "latest_target": 5500.0,
-      "latest_target_date": "20261127",
-      "latest_target_broker": "宏遠證券",
+      "latest_target": 5020.0,
+      "latest_target_date": "20261130",
+      "latest_target_broker": "永豐金",
       "latest_target_rating": "買進",
-      "latest_target_summary": "AI封裝升級帶動高階測試需求持續升溫，晶片封裝面積放大、腳數增加與測試時間拉長，將推升測試座與探針卡需求。公司同步擴充高雄新廠產能，探針與Socket產能於2026、2027年明顯倍增，自製探針比重提升也有助毛利率回升。整體而言，2027年在高階測試需求、產品組合改善與新產能開出下，營收與獲利有望再創高。",
-      "median_target": 6500.0,
-      "potential_return": 97.57,
+      "latest_target_summary": "穎崴受惠AI/HPC需求強勁，3Q26營收與獲利維持高成長，但4Q26因客戶進入新產品轉換期且探針卡營收下滑，營運預期將季減。中長期來看，測試座出貨可望隨AI GPU、AI ASIC與高腳數封裝需求提升而成長，且Pogo pin產能持續擴充、產品組合改善，長期獲利動能仍具支撐。",
+      "median_target": 6400.0,
+      "potential_return": 77.04,
       "entries": [
+        {
+          "date": "20261130",
+          "broker": "永豐金",
+          "rating": "買進",
+          "target": 5020.0,
+          "close": 3615.0,
+          "summary": "穎崴受惠AI/HPC需求強勁，3Q26營收與獲利維持高成長，但4Q26因客戶進入新產品轉換期且探針卡營收下滑，營運預期將季減。中長期來看，測試座出貨可望隨AI GPU、AI ASIC與高腳數封裝需求提升而成長，且Pogo pin產能持續擴充、產品組合改善，長期獲利動能仍具支撐。"
+        },
+        {
+          "date": "20261130",
+          "broker": "美林證券",
+          "rating": "BUY",
+          "target": 6300.0,
+          "close": 3615.0,
+          "summary": "未來成長動能主要來自測試座與探針卡內容升級、AI晶片腳位數增加，以及產能持續擴充。2027年測試座產能將大幅提升，內製化比重也將上升；同時新美系IDM客戶自2027年開始貢獻營收，2028年液冷HyperSocket與功能性burn-in有望更明顯導入。"
+        },
+        {
+          "date": "20261130",
+          "broker": "美林證券",
+          "rating": "BUY",
+          "target": 6300.0,
+          "close": 3615.0,
+          "summary": "未來成長動能主要來自測試座與探針卡內容升級、AI晶片腳位數增加，以及產能持續擴充。2027年測試座產能將大幅提升，內製化比重也將上升；同時新美系IDM客戶自2027年開始貢獻營收，2028年液冷HyperSocket與功能性burn-in有望更明顯導入。"
+        },
         {
           "date": "20261127",
           "broker": "宏遠證券",
@@ -40873,6 +40913,22 @@
         },
         {
           "date": "20261106",
+          "broker": "花旗美邦證券",
+          "rating": "Buy/High Risk",
+          "target": 6500.0,
+          "close": 3295.0,
+          "summary": "3Q26獲利與毛利率優於預期，但擴充高階測試座產能帶來短期成本壓力，且第4季探針卡營收因主要專案暫停而走弱。未來幾季若高階socket占比提升、客戶返利回轉與需求持續擴張，毛利率有望回升；但訂單能見度與客戶／產業集中度仍使成長節奏波動。"
+        },
+        {
+          "date": "20261106",
+          "broker": "花旗美邦證券",
+          "rating": "Buy/High Risk",
+          "target": 6500.0,
+          "close": 3295.0,
+          "summary": "3Q26獲利與毛利率優於預期，但擴充高階測試座產能帶來短期成本壓力，且第4季探針卡營收因主要專案暫停而走弱。未來幾季若高階socket占比提升、客戶返利回轉與需求持續擴張，毛利率有望回升；但訂單能見度與客戶／產業集中度仍使成長節奏波動。"
+        },
+        {
+          "date": "20261106",
           "broker": "大和",
           "rating": "Buy",
           "target": 5160.0,
@@ -40888,20 +40944,20 @@
           "summary": "WinWay 3Q26表現優於預期，主要受產品組合改善帶動毛利率上升；但短期探針卡業務展望偏保守，4Q26因產品轉換與出貨下滑恐有空窗。中長期成長動能仍來自AI/HPC測試複雜度提升、GPU與ASIC設計導入、SLT擴散及新一代HyperSocket方案；2027年起新增socket產能陸續開出，帶動量能回升。"
         },
         {
-          "date": "20261106",
-          "broker": "花旗美邦證券",
-          "rating": "Buy/High Risk",
-          "target": 6500.0,
-          "close": 3295.0,
-          "summary": "3Q26獲利與毛利率優於預期，但擴充高階測試座產能帶來短期成本壓力，且第4季探針卡營收因主要專案暫停而走弱。未來幾季若高階socket占比提升、客戶返利回轉與需求持續擴張，毛利率有望回升；但訂單能見度與客戶／產業集中度仍使成長節奏波動。"
+          "date": "20261103",
+          "broker": "凱基證券",
+          "rating": "增加持股",
+          "target": 8100.0,
+          "close": 4075.0,
+          "summary": "短期受單一大客戶產品迭代與拉貨週期影響，4Q26營收預期季減，營運承壓。但產品組合改善、毛利率回升，加上2027年起CPU與GPU測試需求續強，且測試座產能開出與價格調整帶動，2027-28年營收與獲利仍有成長動能。"
         },
         {
-          "date": "20261106",
-          "broker": "花旗美邦證券",
-          "rating": "Buy/High Risk",
-          "target": 6500.0,
-          "close": 3295.0,
-          "summary": "3Q26獲利與毛利率優於預期，但擴充高階測試座產能帶來短期成本壓力，且第4季探針卡營收因主要專案暫停而走弱。未來幾季若高階socket占比提升、客戶返利回轉與需求持續擴張，毛利率有望回升；但訂單能見度與客戶／產業集中度仍使成長節奏波動。"
+          "date": "20261103",
+          "broker": "凱基證券",
+          "rating": "增加持股",
+          "target": 8100.0,
+          "close": 4075.0,
+          "summary": "短期受單一大客戶產品迭代與拉貨週期影響，4Q26營收預期季減，營運承壓。但產品組合改善、毛利率回升，加上2027年起CPU與GPU測試需求續強，且測試座產能開出與價格調整帶動，2027-28年營收與獲利仍有成長動能。"
         },
         {
           "date": "20261103",
@@ -40910,22 +40966,6 @@
           "target": 6000.0,
           "close": 4075.0,
           "summary": "穎崴受惠AI晶片帶動高階測試需求，2026年營收與獲利可望續創高。短期3Q26毛利率已因產品組合改善回升，4Q26雖營收估季持平，但在探針自製比重提升下，毛利率仍有上行空間。2027年新產能陸續開出，並受AI、先進封裝與CPO相關測試需求推動，營運成長動能可望延續。"
-        },
-        {
-          "date": "20261103",
-          "broker": "凱基證券",
-          "rating": "增加持股",
-          "target": 8100.0,
-          "close": 4075.0,
-          "summary": "短期受單一大客戶產品迭代與拉貨週期影響，4Q26營收預期季減，營運承壓。但產品組合改善、毛利率回升，加上2027年起CPU與GPU測試需求續強，且測試座產能開出與價格調整帶動，2027-28年營收與獲利仍有成長動能。"
-        },
-        {
-          "date": "20261103",
-          "broker": "凱基證券",
-          "rating": "增加持股",
-          "target": 8100.0,
-          "close": 4075.0,
-          "summary": "短期受單一大客戶產品迭代與拉貨週期影響，4Q26營收預期季減，營運承壓。但產品組合改善、毛利率回升，加上2027年起CPU與GPU測試需求續強，且測試座產能開出與價格調整帶動，2027-28年營收與獲利仍有成長動能。"
         },
         {
           "date": "20261008",
@@ -41153,11 +41193,11 @@
         },
         {
           "date": "20260504",
-          "broker": "花旗美邦證券",
-          "rating": "Buy/High Risk",
-          "target": 10000.0,
+          "broker": "摩根士丹利證券",
+          "rating": "Overweight",
+          "target": 12000.0,
           "close": 10700.0,
-          "summary": "穎崴科技於1Q26的業績符合預期，受益於產品組合的變化和產能的擴張，其新設設備預計在今年第二季度開始貢獻營運，使公司能充分利用次世代AI類GPU平台的增長機會，並在全球供應鏈中發揮重要作用。"
+          "summary": "穎崴科技於2026年第1季展現顯著成長，業績符合市場預期，其增長主因包括具突破性的Cobra VPC探針卡以及AI GPU/CPU市場的需求。預期MEMS探針卡將壓縮上半年利潤，但隨著產品組合優化及產業需求擴展，下半年將有所改善，為未來提供更多企業展望。"
         },
         {
           "date": "20260504",
@@ -41169,11 +41209,11 @@
         },
         {
           "date": "20260504",
-          "broker": "摩根士丹利證券",
-          "rating": "Overweight",
-          "target": 12000.0,
+          "broker": "花旗美邦證券",
+          "rating": "Buy/High Risk",
+          "target": 10000.0,
           "close": 10700.0,
-          "summary": "穎崴科技於2026年第1季展現顯著成長，業績符合市場預期，其增長主因包括具突破性的Cobra VPC探針卡以及AI GPU/CPU市場的需求。預期MEMS探針卡將壓縮上半年利潤，但隨著產品組合優化及產業需求擴展，下半年將有所改善，為未來提供更多企業展望。"
+          "summary": "穎崴科技於1Q26的業績符合預期，受益於產品組合的變化和產能的擴張，其新設設備預計在今年第二季度開始貢獻營運，使公司能充分利用次世代AI類GPU平台的增長機會，並在全球供應鏈中發揮重要作用。"
         },
         {
           "date": "20260320",
@@ -41288,17 +41328,17 @@
           "summary": "穎崴科技(WinWay, 6515)展望未來受到系統層級測試(SLT)市場突破的支持，預期其收益及盈餘在未來幾年將大幅增長。該公司成功從最終測試市場擴展到SLT市場，並獲美國AI GPU和ASIC客戶採納其技術。此外，透過新產品開發、高頻升級需求及AI推動的探針卡業務增長，加上多項利好因素，其未來發展前景十分積極。"
         }
       ],
-      "recent_count": 17,
+      "recent_count": 20,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3367
+      "percent_b": 0.5563
     },
     {
       "stock_id": "6526",
       "stock_name": "達發",
-      "close": 665.0,
+      "close": 685.0,
       "max_target": 995.0,
       "max_target_date": "20261014",
       "max_target_broker": "國泰",
@@ -41310,7 +41350,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "達發未來成長主軸仍在光通訊與有線網通。100G DSP將於2027上半年逐步放量，帶動光通訊營收延續倍數成長；寬頻25G/50G PON預計2027年量產，配合AI資料中心OOB與乙太網規格升級；低軌衛星地面設備升級也將推升2.5G乙太網PHY需求，成為新動能。",
       "median_target": 900.0,
-      "potential_return": 35.34,
+      "potential_return": 31.39,
       "entries": [
         {
           "date": "20261110",
@@ -41564,14 +41604,14 @@
       "recent_count": 7,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.4014
+      "percent_b": 0.5196
     },
     {
       "stock_id": "6531",
       "stock_name": "愛普*",
-      "close": 533.0,
+      "close": 551.0,
       "max_target": 1050.0,
       "max_target_date": "20261111",
       "max_target_broker": "中國信託綜合證券",
@@ -41583,7 +41623,7 @@
       "latest_target_rating": "Overweight",
       "latest_target_summary": "未來成長主軸將由SiCap帶動，預期2027年可躍升為最大業務，主要受EMIB需求拉動，後續再延伸至更廣泛的HPC與手機應用。IoT業務則受記憶體漲價與產品升級支撐，維持成長動能；VHM短期仍在開發與早期導入階段，較可能在2027年後逐步貢獻。整體獲利成長動能強，2025至2028年EPS維持高成長。",
       "median_target": 993.0,
-      "potential_return": 86.3,
+      "potential_return": 80.22,
       "entries": [
         {
           "date": "20261112",
@@ -41837,9 +41877,9 @@
       "recent_count": 6,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1696
+      "percent_b": 0.235
     },
     {
       "stock_id": "6584",
@@ -42174,7 +42214,7 @@
     {
       "stock_id": "6669",
       "stock_name": "緯穎",
-      "close": 1570.0,
+      "close": 1735.0,
       "max_target": 7350.0,
       "max_target_date": "20260908",
       "max_target_broker": "瑞銀證券",
@@ -42186,7 +42226,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "未來幾季成長動能主要來自ASIC AI伺服器新世代機種量產、液冷ASIC AI伺服器出貨增加，以及GPU AI伺服器機架放量。9月與10月表現符合預期，4Q26營收可望維持強勁，1Q27進一步加速。毛利率短期受AI伺服器爬坡與新機種NRE減少影響，但營運效率改善可部分抵銷。",
       "median_target": 2530.0,
-      "potential_return": 61.15,
+      "potential_return": 45.82,
       "entries": [
         {
           "date": "20261113",
@@ -42904,14 +42944,14 @@
       "recent_count": 21,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.4775
+      "percent_b": 0.7795
     },
     {
       "stock_id": "6672",
       "stock_name": "騰輝電子-KY",
-      "close": 389.0,
+      "close": 424.0,
       "max_target": 645.0,
       "max_target_date": "20261116",
       "max_target_broker": "中國信託綜合證券",
@@ -42923,7 +42963,7 @@
       "latest_target_rating": "BUY",
       "latest_target_summary": "未來成長動能來自特殊材料與高速材料持續放量、產品組合優化，以及泰國廠與昆山廠擴產。3Q26 受惠漲價與高毛利產品占比提升，毛利率創高，PI、不流膠PP與高速材料後續若持續導入新客戶與新專案，營收與獲利有望維持強勁成長。",
       "median_target": 612.5,
-      "potential_return": 57.46,
+      "potential_return": 44.46,
       "entries": [
         {
           "date": "20261125",
@@ -43009,14 +43049,14 @@
       "recent_count": 4,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2729
+      "percent_b": 0.43
     },
     {
       "stock_id": "6770",
       "stock_name": "力積電",
-      "close": 50.5,
+      "close": 53.7,
       "max_target": 125.0,
       "max_target_date": "20261022",
       "max_target_broker": "美林證券",
@@ -43028,7 +43068,7 @@
       "latest_target_rating": "Overweight",
       "latest_target_summary": "力積電未來成長動能主要來自記憶體與邏輯代工漲價、產能利用率維持高檔，以及多項新成長引擎陸續發酵。預期4Q26毛利率可再突破50%，2027年營收有望年增40%以上，並受惠8吋與12吋邏輯代工再漲價、P5遷移設備復工，以及AI相關產品與合作帶動，獲利與毛利率可望延續強勢。",
       "median_target": 100.0,
-      "potential_return": 98.02,
+      "potential_return": 86.22,
       "entries": [
         {
           "date": "20261022",
@@ -43210,14 +43250,14 @@
       "recent_count": 5,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3154
+      "percent_b": 0.5064
     },
     {
       "stock_id": "6781",
       "stock_name": "AES-KY",
-      "close": 652.0,
+      "close": 691.0,
       "max_target": 1550.0,
       "max_target_date": "20261109",
       "max_target_broker": "花旗美邦證券",
@@ -43229,7 +43269,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "AES 3Q表現優於預期，BBU需求強勁且產品組合升級支撐毛利；短期低壓BBU仍有成長動能，資料中心擴建與GPU功耗提升可帶動滲透率與單機內容增加。高壓HVDC商轉雖延後至2027年下半年，但工程與客戶關係有利後續放量；非BBU新應用如電信、AGV/AMR也將擴大成長基礎。",
       "median_target": 1390.0,
-      "potential_return": 113.19,
+      "potential_return": 101.16,
       "entries": [
         {
           "date": "20261109",
@@ -43339,14 +43379,14 @@
       "recent_count": 4,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2833
+      "percent_b": 0.4346
     },
     {
       "stock_id": "6805",
       "stock_name": "富世達",
-      "close": 1620.0,
+      "close": 1780.0,
       "max_target": 4000.0,
       "max_target_date": "20261103",
       "max_target_broker": "摩根大通證券",
@@ -43358,7 +43398,7 @@
       "latest_target_rating": "強力買進",
       "latest_target_summary": "富世達營收結構已明顯轉向AI伺服器，液冷快接頭與伺服器滑軌成為主要成長動能。2027年在液冷滲透率提升、GPU/ASIC新專案放量、QD與滑軌產能擴充，以及高毛利產品占比提高下，營收與獲利預期可望大幅成長；但若客戶認證、出貨時程或產能利用率不如預期，成長動能可能受影響。",
       "median_target": 3000.0,
-      "potential_return": 85.19,
+      "potential_return": 68.54,
       "entries": [
         {
           "date": "20261110",
@@ -43370,27 +43410,27 @@
         },
         {
           "date": "20261104",
+          "broker": "高盛證券",
+          "rating": "Buy",
+          "target": 2390.0,
+          "close": 2080.0,
+          "summary": "未來幾季營收與毛利率可望續增，主因是AI伺服器液冷相關QD產品滲透率提升、Vera Rubin帶動QD用量增加，以及ASIC客戶出貨放量；同時QD產能已擴至每月450萬件，有助接單與供應跟上需求。2027至2028年伺服器相關業務比重上升，將推動獲利結構改善與毛利率擴張。"
+        },
+        {
+          "date": "20261104",
+          "broker": "高盛證券",
+          "rating": "Buy",
+          "target": 2390.0,
+          "close": 2080.0,
+          "summary": "未來幾季營收與毛利率可望續增，主因是AI伺服器液冷相關QD產品滲透率提升、Vera Rubin帶動QD用量增加，以及ASIC客戶出貨放量；同時QD產能已擴至每月450萬件，有助接單與供應跟上需求。2027至2028年伺服器相關業務比重上升，將推動獲利結構改善與毛利率擴張。"
+        },
+        {
+          "date": "20261104",
           "broker": "統一證券",
           "rating": "買進",
           "target": 2920.0,
           "close": 2080.0,
           "summary": "富世達2026年營運受惠伺服器QD占比大幅提升，產品組合優化帶動毛利率創高；雖4Q26因中系手機拉貨保守與VR放量時程遞延，營收略下修，但伺服器與ASIC動能仍強，2027年在VR放量、CSP ASIC專案貢獻及產能擴張下，成長性仍高。"
-        },
-        {
-          "date": "20261104",
-          "broker": "高盛證券",
-          "rating": "Buy",
-          "target": 2390.0,
-          "close": 2080.0,
-          "summary": "未來幾季營收與毛利率可望續增，主因是AI伺服器液冷相關QD產品滲透率提升、Vera Rubin帶動QD用量增加，以及ASIC客戶出貨放量；同時QD產能已擴至每月450萬件，有助接單與供應跟上需求。2027至2028年伺服器相關業務比重上升，將推動獲利結構改善與毛利率擴張。"
-        },
-        {
-          "date": "20261104",
-          "broker": "高盛證券",
-          "rating": "Buy",
-          "target": 2390.0,
-          "close": 2080.0,
-          "summary": "未來幾季營收與毛利率可望續增，主因是AI伺服器液冷相關QD產品滲透率提升、Vera Rubin帶動QD用量增加，以及ASIC客戶出貨放量；同時QD產能已擴至每月450萬件，有助接單與供應跟上需求。2027至2028年伺服器相關業務比重上升，將推動獲利結構改善與毛利率擴張。"
         },
         {
           "date": "20261104",
@@ -43418,14 +43458,6 @@
         },
         {
           "date": "20261103",
-          "broker": "凱基證券",
-          "rating": "增加持股",
-          "target": 2905.0,
-          "close": 2160.0,
-          "summary": "富世達2026至2027年展望偏正向，成長主軸由伺服器快接頭與滑軌帶動。3Q26獲利優於預期，主因伺服器營收比重提升與產品組合優化，毛利率表現亮眼。4Q26雖受智慧型手機需求放緩影響，但伺服器新產品出貨與客戶認證推進，仍可支撐營收成長。進入2027年後，受惠GPU與ASIC機櫃需求、規格升級與新客戶加入，營運動能可望再加速。"
-        },
-        {
-          "date": "20261103",
           "broker": "元大投顧",
           "rating": "買進",
           "target": 3100.0,
@@ -43447,6 +43479,14 @@
           "target": 2910.0,
           "close": 2160.0,
           "summary": "富世達2027年前景轉佳，主因AI伺服器趨勢帶動，且液冷滲透率提升、每櫃快接頭出貨量增加與規格升級有助ASP擴張。3Q26營收、毛利率與營益率皆創高，伺服器營收占比快速攀升，顯示產品組合持續優化。整體來看，2026至2028年營收與獲利可望維持成長，且毛利率有擴張空間。"
+        },
+        {
+          "date": "20261103",
+          "broker": "凱基證券",
+          "rating": "增加持股",
+          "target": 2905.0,
+          "close": 2160.0,
+          "summary": "富世達2026至2027年展望偏正向，成長主軸由伺服器快接頭與滑軌帶動。3Q26獲利優於預期，主因伺服器營收比重提升與產品組合優化，毛利率表現亮眼。4Q26雖受智慧型手機需求放緩影響，但伺服器新產品出貨與客戶認證推進，仍可支撐營收成長。進入2027年後，受惠GPU與ASIC機櫃需求、規格升級與新客戶加入，營運動能可望再加速。"
         },
         {
           "date": "20261103",
@@ -43538,19 +43578,19 @@
         },
         {
           "date": "20260805",
-          "broker": "元大投顧",
-          "rating": "買進",
-          "target": 2380.0,
-          "close": 1600.0,
-          "summary": "富世達2026年下半年動能主要來自VR水冷產品放量、ASIC伺服器滑軌開始出貨，以及GB300相關水冷接頭需求提升；其中QD預計8月量產，稼動率將明顯提升。雖然2Q26受手機出貨放緩與伺服器新舊產品轉換影響，但產品組合改善已帶動毛利率上升，後續隨VR認證與新專案導入，營運與獲利仍具續升空間。"
-        },
-        {
-          "date": "20260805",
           "broker": "元富證券投顧",
           "rating": "BUY",
           "target": 2500.0,
           "close": 1600.0,
           "summary": "未來幾季成長動能主要來自伺服器業務擴張與產品組合優化。2H26 各平台持續投入生產，快接頭由水冷板層級擴張至 Rack manifolds，ASP 有望提高；中國廠產能已滿載，越南廠持續爬升，並有擴產機會。手機則進入旺季，三折與左右折產品備貨積極，營收有望季增。"
+        },
+        {
+          "date": "20260805",
+          "broker": "元大投顧",
+          "rating": "買進",
+          "target": 2380.0,
+          "close": 1600.0,
+          "summary": "富世達2026年下半年動能主要來自VR水冷產品放量、ASIC伺服器滑軌開始出貨，以及GB300相關水冷接頭需求提升；其中QD預計8月量產，稼動率將明顯提升。雖然2Q26受手機出貨放緩與伺服器新舊產品轉換影響，但產品組合改善已帶動毛利率上升，後續隨VR認證與新專案導入，營運與獲利仍具續升空間。"
         },
         {
           "date": "20260805",
@@ -43586,19 +43626,19 @@
         },
         {
           "date": "20260804",
-          "broker": "大和",
-          "rating": "Buy",
-          "target": 2615.0,
-          "close": 1590.0,
-          "summary": "富世達後續成長動能主要來自AI伺服器趨勢、液冷滲透率提升，以及GPU與ASIC專案放量，帶動2026至2028年伺服器營收持續擴張。雖然2Q26營收受摺疊手機與伺服器產品轉換影響而低於預期，但毛利率與營益率創高，顯示製程改善與產品組合優化已開始反映。"
-        },
-        {
-          "date": "20260804",
           "broker": "凱基證券",
           "rating": "增加持股",
           "target": 2385.0,
           "close": 1590.0,
           "summary": "富世達未來成長動能主要來自伺服器業務擴張，2H26多個快接頭與滑軌新專案將出貨，2027年GPU與ASIC機櫃相關產品放量，帶動營收與獲利持續成長。另隨伺服器比重提升、製程優化與組裝自動化改善，毛利率有望續升。不過2H26 ODM VR200機櫃組裝量低於原先預期，短期營收預估已下修，且摺疊手機滲透率與伺服器需求仍是重要變數。"
+        },
+        {
+          "date": "20260804",
+          "broker": "大和",
+          "rating": "Buy",
+          "target": 2615.0,
+          "close": 1590.0,
+          "summary": "富世達後續成長動能主要來自AI伺服器趨勢、液冷滲透率提升，以及GPU與ASIC專案放量，帶動2026至2028年伺服器營收持續擴張。雖然2Q26營收受摺疊手機與伺服器產品轉換影響而低於預期，但毛利率與營益率創高，顯示製程改善與產品組合優化已開始反映。"
         },
         {
           "date": "20260624",
@@ -43650,14 +43690,6 @@
         },
         {
           "date": "20260506",
-          "broker": "中國信託綜合證券",
-          "rating": "買進",
-          "target": 3200.0,
-          "close": 1880.0,
-          "summary": "富世達透過AI伺服器需求的快速增長以及液冷技術的導入，2026至2027年將展望持續。2026年下半年伺服器新平台的切入及水冷技術的廣泛應用將助推營收明顯增長；預期2027年包括AI伺服器需求的持續強勁、產品技術認證擴散和市場占有率的提升，對公司將有明顯的正面影響。"
-        },
-        {
-          "date": "20260506",
           "broker": "永豐金",
           "rating": "買進",
           "target": 2400.0,
@@ -43679,6 +43711,14 @@
           "target": 2600.0,
           "close": 1880.0,
           "summary": "富世達預期未來會因產品組合持續優化以及自動化效益提升，擴展QD與滑軌出貨量，加速在伺服器和手機市場的佈局。此外，隨著快接頭市場和相關平台需求成長，公司將受惠於母公司資源優勢並進一步推動營收增長。"
+        },
+        {
+          "date": "20260506",
+          "broker": "中國信託綜合證券",
+          "rating": "買進",
+          "target": 3200.0,
+          "close": 1880.0,
+          "summary": "富世達透過AI伺服器需求的快速增長以及液冷技術的導入，2026至2027年將展望持續。2026年下半年伺服器新平台的切入及水冷技術的廣泛應用將助推營收明顯增長；預期2027年包括AI伺服器需求的持續強勁、產品技術認證擴散和市場占有率的提升，對公司將有明顯的正面影響。"
         },
         {
           "date": "20260505",
@@ -43871,35 +43911,19 @@
           "target": 2000.0,
           "close": 1570.0,
           "summary": "Fositek對未來的展望持樂觀態度，特別是服務器相關產品的收入表現優於預期。公司預計在2026年服務器收入將占總收入的54%，增速明顯。為支持收入與毛利率的增長，公司正積極提升其快速接頭產品的銷量。預測2025至2027年的每股盈餘年均複合增長率將達到61.5%。"
-        },
-        {
-          "date": "20251205",
-          "broker": "凱基證券",
-          "rating": "增加持股",
-          "target": 1905.0,
-          "close": 1550.0,
-          "summary": "公司因應AI和伺服器需求的成長，預期在2026年和2027年的營收將顯著增加。其獲利增長預估主要動能來自強勁的GPU與ASIC伺服器需求和滑軌業務的成功擴展，公司目標上修目標價，表現出對未來財務表現的樂觀態度。然而，市場上折疊智慧型手機滲透率低和伺服器需求疲軟仍是投資風險。"
-        },
-        {
-          "date": "20251205",
-          "broker": "凱基證券",
-          "rating": "增加持股",
-          "target": 1905.0,
-          "close": 1550.0,
-          "summary": "公司因應AI和伺服器需求的成長，預期在2026年和2027年的營收將顯著增加。其獲利增長預估主要動能來自強勁的GPU與ASIC伺服器需求和滑軌業務的成功擴展，公司目標上修目標價，表現出對未來財務表現的樂觀態度。然而，市場上折疊智慧型手機滲透率低和伺服器需求疲軟仍是投資風險。"
         }
       ],
       "recent_count": 21,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.3068
+      "percent_b": 0.5018
     },
     {
       "stock_id": "7769",
       "stock_name": "鴻勁",
-      "close": 3055.0,
+      "close": 3360.0,
       "max_target": 10000.0,
       "max_target_date": "20261028",
       "max_target_broker": "瑞銀證券",
@@ -43911,7 +43935,7 @@
       "latest_target_rating": "買進",
       "latest_target_summary": "展望未來幾季，鴻勁營運動能可望延續，主因OSAT客戶持續擴產、AI GPU與ASIC需求穩定，帶動高階ATC Handler與整合機台出貨維持強勁。1Q27起CPO光電同測設備將進入量產，2H27起營收認列可望逐步顯現；同時Mega Tray與高功率ATC、SLT機台需求升溫，加上產能擴充，有助產品組合轉佳、毛利率與獲利續向上。",
       "median_target": 8500.0,
-      "potential_return": 178.23,
+      "potential_return": 152.98,
       "entries": [
         {
           "date": "20261123",
@@ -44477,14 +44501,14 @@
       "recent_count": 14,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2105
+      "percent_b": 0.361
     },
     {
       "stock_id": "8016",
       "stock_name": "矽創",
-      "close": 241.0,
+      "close": 246.5,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -44542,14 +44566,14 @@
       "recent_count": 0,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2776
+      "percent_b": 0.3768
     },
     {
       "stock_id": "8021",
       "stock_name": "尖點",
-      "close": 261.5,
+      "close": 283.0,
       "max_target": 800.0,
       "max_target_date": "20260924",
       "max_target_broker": "中國信託綜合證券",
@@ -44561,7 +44585,7 @@
       "latest_target_rating": "強力買進",
       "latest_target_summary": "尖點受惠AI伺服器帶動高階PCB升級，鑽針長徑比與使用門檻提高，推升高階鍍膜鑽針需求與ASP。公司持續擴充產能，2027年前成長動能主要來自新產能開出、產品組合升級與鑽孔服務改善；惟日系鎢鋼原料成本上漲及擴產初期折舊、費用增加，可能壓抑毛利率改善幅度。",
       "median_target": 592.5,
-      "potential_return": 126.58,
+      "potential_return": 109.36,
       "entries": [
         {
           "date": "20261111",
@@ -44671,19 +44695,19 @@
       "recent_count": 8,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.16
+      "percent_b": 0.2741
     },
     {
       "stock_id": "8033",
       "stock_name": "雷虎",
       "market": "上市",
       "has_target_price": false,
-      "close": 113.0,
-      "close_date": "20261127",
+      "close": 117.5,
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1385,
+      "percent_b": 0.2344,
       "max_target": null,
       "max_target_date": null,
       "max_target_broker": null,
@@ -44702,7 +44726,7 @@
     {
       "stock_id": "8046",
       "stock_name": "南電",
-      "close": 731.0,
+      "close": 747.0,
       "max_target": 2700.0,
       "max_target_date": "20261109",
       "max_target_broker": "高盛證券",
@@ -44714,7 +44738,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "未來幾季成長動能主要來自高階ABF與BT基板價格調漲，以及高階產品出貨占比提升。4Q26 ABF毛利率已超過40%，高階產品貢獻升至50%以上，2027年可望進一步取得高階市場份額，帶動整體毛利率續升。另有1.6T交換器與新AI專案推動，4Q26營收估較前季成長約20%，且2028年仍有新產能投資規劃，顯示中長期仍有擴張空間。",
       "median_target": 1700.0,
-      "potential_return": 132.56,
+      "potential_return": 127.58,
       "entries": [
         {
           "date": "20261109",
@@ -45176,9 +45200,9 @@
       "recent_count": 18,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2237
+      "percent_b": 0.2653
     },
     {
       "stock_id": "8099",
@@ -45207,7 +45231,7 @@
     {
       "stock_id": "8150",
       "stock_name": "南茂",
-      "close": 71.3,
+      "close": 73.6,
       "max_target": 166.0,
       "max_target_date": "20261008",
       "max_target_broker": "瑞銀證券",
@@ -45219,7 +45243,7 @@
       "latest_target_rating": "Buy",
       "latest_target_summary": "未來幾季營運動能主要來自記憶體需求延續轉強、OLED iPhone 拉貨支撐驅動 IC，以及更有利的產品組合帶動毛利率回升。2027年起，光學相關封測與AI ASIC測試可望逐步貢獻，搭配客戶導入新世代產品與測試業務擴張，成長性有望進一步提升。",
       "median_target": 166.0,
-      "potential_return": 132.82,
+      "potential_return": 125.54,
       "entries": [
         {
           "date": "20261110",
@@ -45345,14 +45369,14 @@
       "recent_count": 6,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2969
+      "percent_b": 0.38
     },
     {
       "stock_id": "8210",
       "stock_name": "勤誠",
-      "close": 482.5,
+      "close": 492.0,
       "max_target": 1600.0,
       "max_target_date": "20261008",
       "max_target_broker": "摩根士丹利證券",
@@ -45364,7 +45388,7 @@
       "latest_target_rating": "Upgrade to Buy",
       "latest_target_summary": "勤誠未來成長主軸仍在AI伺服器與機櫃業務，惟4Q26受單一大客戶製程調整與驗證影響，營收僅估持平、獲利短期承壓。中長期則受惠美系AI需求、機櫃占比提升，以及美國、馬來西亞、越南等新產能逐步到位，2027年營收與獲利可望維持成長，但毛利率與費用率仍受新產品組合與產能爬坡影響。",
       "median_target": 650.0,
-      "potential_return": 34.72,
+      "potential_return": 32.11,
       "entries": [
         {
           "date": "20261118",
@@ -45922,9 +45946,9 @@
       "recent_count": 20,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.2503
+      "percent_b": 0.2924
     },
     {
       "stock_id": "8299",
@@ -46635,7 +46659,7 @@
     {
       "stock_id": "8996",
       "stock_name": "高力",
-      "close": 956.0,
+      "close": 1010.0,
       "max_target": 1950.0,
       "max_target_date": "20260922",
       "max_target_broker": "群益證券",
@@ -46647,7 +46671,7 @@
       "latest_target_rating": "TRADING BUY",
       "latest_target_summary": "高力2H26水冷產品出貨淡季結束，新產品、新客戶與新產能陸續貢獻，營運可望重回成長。2026年在燃料電池與水冷產品需求強勁帶動下，營收與獲利預估大幅成長；2027年雖基期墊高，但仍維持顯著成長，不過美國資料中心建置變數可能影響後續動能。",
       "median_target": 1575.0,
-      "potential_return": 64.75,
+      "potential_return": 55.94,
       "entries": [
         {
           "date": "20261105",
@@ -46861,9 +46885,9 @@
       "recent_count": 3,
       "market": "上市",
       "has_target_price": true,
-      "close_date": "20261127",
+      "close_date": "20261130",
       "close_source": "kline",
-      "percent_b": 0.1576
+      "percent_b": 0.2454
     }
   ],
   "watchlist": "看盤重點",
