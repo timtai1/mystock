@@ -38,6 +38,7 @@ jobs:
 
       - name: Fetch Target Prices
         env:
+          CMONEY_REFRESH_TOKEN: ${{ secrets.CMONEY_REFRESH_TOKEN }}
           CMONEY_ACCOUNT: ${{ secrets.ACCOUNT }}
           CMONEY_PASSWORD: ${{ secrets.HASHED_PASSWORD }}
         run: python fetch_target_price.py

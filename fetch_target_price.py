@@ -24,8 +24,9 @@ import urllib3
 # 設定區（可依需求修改）
 # ============================================================
 
-# Authorization Bearer Token（優先從 credential.txt 登入取得，若無則回退到環境變數）
+# Authorization Bearer Token（優先透過 refresh_token 或 credential.txt 換取，若無則回退到環境變數）
 # credential.txt 格式：
+#   refresh_token=...
 #   account=+886...
 #   hashed_password=...
 CMONEY_AUTH_TOKEN = os.environ.get("CMONEY_AUTH_TOKEN", "").strip()
@@ -75,48 +76,92 @@ CREDENTIAL_FILE = "credential.txt"
 
 CMONEY_TRACE_CONTEXT = json.dumps({
     "appId": 2,
-    "osVersion": "26.3.1",
-    "appVersion": "10.124.0",
+    "osVersion": "27.3.1",
+    "appVersion": "10.156.0",
     "manufacturer": "Apple",
     "model": "iPhone16,1",
     "osName": "iOS",
     "platform": 1,
 }, separators=(",", ":"))
 
+CMONEY_USER_AGENT = "%E7%B1%8C%E7%A2%BCK%E7%B7%9A/10.156.0.261223.0 CFNetwork/3896.300.71.2.4 Darwin/27.3.0"
+
+
+def _load_credentials() -> dict:
+    """Load credentials from environment variables, falling back to credential.txt."""
+    creds = {
+        "refresh_token": os.environ.get("CMONEY_REFRESH_TOKEN", "").strip(),
+        "account": os.environ.get("CMONEY_ACCOUNT", "").strip(),
+        "hashed_password": os.environ.get("CMONEY_PASSWORD", "").strip(),
+    }
+
+    cred_path = SCRIPT_DIR / CREDENTIAL_FILE
+    if cred_path.exists() and (not creds["refresh_token"] or not creds["account"] or not creds["hashed_password"]):
+        try:
+            with cred_path.open("r", encoding="utf-8") as f:
+                for line in f:
+                    if "=" in line:
+                        key, val = line.strip().split("=", 1)
+                        key, val = key.strip(), val.strip()
+                        if key in creds and not creds[key]:
+                            creds[key] = val
+        except Exception as e:
+            print(f"[警告] 讀取 {CREDENTIAL_FILE} 失敗：{e}")
+
+    return creds
+
 
 def get_cmoney_token() -> str:
-    """從環境變數或 credential.txt 讀取帳密並登入 CMoney 取得 access_token"""
-    account = os.environ.get("CMONEY_ACCOUNT", "").strip()
-    hashed_password = os.environ.get("CMONEY_PASSWORD", "").strip()
+    """優先使用 refresh_token (OAuth PKCE 流程) 換發 access_token，失敗時回退舊帳密登入"""
+    creds = _load_credentials()
+    refresh_token = creds["refresh_token"]
+    account = creds["account"]
+    hashed_password = creds["hashed_password"]
 
-    if not account or not hashed_password:
-        cred_path = SCRIPT_DIR / CREDENTIAL_FILE
-        if cred_path.exists():
-            try:
-                with cred_path.open("r", encoding="utf-8") as f:
-                    for line in f:
-                        if "=" in line:
-                            key, val = line.strip().split("=", 1)
-                            if key == "account":
-                                account = val
-                            elif key == "hashed_password":
-                                hashed_password = val
-            except Exception as e:
-                print(f"[警告] 讀取 {CREDENTIAL_FILE} 失敗：{e}")
-        
-    if not account or not hashed_password:
-        return ""
-
-    print(f"[資訊] 正在登入 CMoney (帳號: {account}) ...")
-    
     headers = {
         "Cmoneyapi-Trace-Context": CMONEY_TRACE_CONTEXT,
         "X-Cmapi-Trace-Context": json.dumps({"Platform": 1, "AppId": 2, "Mode": 3}, separators=(",", ":")),
         "Content-Type": "application/x-www-form-urlencoded; charset=utf-8",
-        "User-Agent": "ChipK/10.124.0.260416.0 CFNetwork/3860.400.51 Darwin/25.3.0",
+        "User-Agent": CMONEY_USER_AGENT,
         "Accept": "*/*",
     }
-    
+
+    # Prefer OAuth refresh_token grant since CMoney migrated mobile login to Authorization Code + PKCE
+    if refresh_token:
+        print("[資訊] 正在使用 refresh_token 換發 CMoney access_token ...")
+        payload = {
+            "grant_type": "refresh_token",
+            "refresh_token": refresh_token,
+            "client_id": "cmchipkmobile",
+        }
+        try:
+            resp = requests.post(
+                LOGIN_URL,
+                headers=headers,
+                data=payload,
+                timeout=REQUEST_TIMEOUT,
+                verify=VERIFY_SSL,
+            )
+            if resp.status_code == 200:
+                data = resp.json()
+                token = data.get("access_token")
+                if token:
+                    print("[成功] refresh_token 換發成功，已取得新 Token。")
+                    new_rt = data.get("refresh_token")
+                    if new_rt and new_rt != refresh_token:
+                        print("[警告] CMoney 回傳了新的 refresh_token，請注意可能需要更新儲存的 refresh_token。")
+                    return token
+                print("[失敗] refresh_token 回應中未包含 access_token")
+            else:
+                print(f"[失敗] refresh_token 換發失敗 HTTP {resp.status_code}: {resp.text}")
+        except Exception as e:
+            print(f"[錯誤] refresh_token 換發過程發生異常：{e}")
+
+    if not account or not hashed_password:
+        return ""
+
+    print(f"[資訊] 正在登入 CMoney (帳號: {account}) ...")
+
     payload = {
         "grant_type": "password",
         "account": account,
@@ -124,7 +169,7 @@ def get_cmoney_token() -> str:
         "client_id": "cmchipkmobile",
         "login_method": "cellphone",
     }
-    
+
     try:
         resp = requests.post(
             LOGIN_URL,
@@ -145,7 +190,7 @@ def get_cmoney_token() -> str:
             print(f"[失敗] 登入失敗 HTTP {resp.status_code}: {resp.text}")
     except Exception as e:
         print(f"[錯誤] 登入過程發生異常：{e}")
-        
+
     return ""
 
 
@@ -161,7 +206,7 @@ def build_headers():
         # 故意不接受 br (Brotli)，因為 Python requests 沒內建 Brotli 解壓。
         # 只留 gzip, deflate 讓 requests 自動解壓。
         "Accept-Encoding": "gzip, deflate",
-        "User-Agent": "ChipK/10.124.0.260416.0 CFNetwork/3860.400.51 Darwin/25.3.0",
+        "User-Agent": CMONEY_USER_AGENT,
     }
 
 
