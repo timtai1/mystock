@@ -24,11 +24,10 @@ import urllib3
 # 設定區（可依需求修改）
 # ============================================================
 
-# Authorization Bearer Token（優先透過 refresh_token 或 credential.txt 換取，若無則回退到環境變數）
+# Authorization Bearer Token（優先透過帳密自動登入換取，若無則回退到 refresh_token 或環境變數）
 # credential.txt 格式：
-#   refresh_token=...
-#   account=+886...
-#   hashed_password=...
+#   account=timtai2@gmail.com
+#   password=...
 CMONEY_AUTH_TOKEN = os.environ.get("CMONEY_AUTH_TOKEN", "").strip()
 
 # 每檔股票之間的間隔時間（毫秒）
@@ -90,13 +89,15 @@ CMONEY_USER_AGENT = "%E7%B1%8C%E7%A2%BCK%E7%B7%9A/10.156.0.261223.0 CFNetwork/38
 def _load_credentials() -> dict:
     """Load credentials from environment variables, falling back to credential.txt."""
     creds = {
-        "refresh_token": os.environ.get("CMONEY_REFRESH_TOKEN", "").strip(),
         "account": os.environ.get("CMONEY_ACCOUNT", "").strip(),
-        "hashed_password": os.environ.get("CMONEY_PASSWORD", "").strip(),
+        "password": os.environ.get("CMONEY_PASSWORD", "").strip(),
+        "hashed_password": os.environ.get("CMONEY_HASHED_PASSWORD", "").strip(),
+        "login_method": os.environ.get("CMONEY_LOGIN_METHOD", "").strip(),
+        "refresh_token": os.environ.get("CMONEY_REFRESH_TOKEN", "").strip(),
     }
 
     cred_path = SCRIPT_DIR / CREDENTIAL_FILE
-    if cred_path.exists() and (not creds["refresh_token"] or not creds["account"] or not creds["hashed_password"]):
+    if cred_path.exists():
         try:
             with cred_path.open("r", encoding="utf-8") as f:
                 for line in f:
@@ -112,11 +113,14 @@ def _load_credentials() -> dict:
 
 
 def get_cmoney_token() -> str:
-    """優先使用 refresh_token (OAuth PKCE 流程) 換發 access_token，失敗時回退舊帳密登入"""
+    """自動登入 CMoney 取得 access_token（優先使用新版明文 password grant，失敗時回退 refresh_token）"""
     creds = _load_credentials()
-    refresh_token = creds["refresh_token"]
     account = creds["account"]
+    password = creds["password"]
     hashed_password = creds["hashed_password"]
+    refresh_token = creds["refresh_token"]
+    # Infer login_method from account format so email and cellphone accounts both work
+    login_method = creds["login_method"] or ("email" if "@" in account else "cellphone")
 
     headers = {
         "Cmoneyapi-Trace-Context": CMONEY_TRACE_CONTEXT,
@@ -126,7 +130,36 @@ def get_cmoney_token() -> str:
         "Accept": "*/*",
     }
 
-    # Prefer OAuth refresh_token grant since CMoney migrated mobile login to Authorization Code + PKCE
+    # CMoney identity/token migrated from MD5 hashed_password to plain password over HTTPS
+    if account and password:
+        print(f"[資訊] 正在登入 CMoney (帳號: {account}, 方式: {login_method}) ...")
+        payload = {
+            "grant_type": "password",
+            "account": account,
+            "password": password,
+            "client_id": "cmchipkmobile",
+            "login_method": login_method,
+        }
+        try:
+            resp = requests.post(
+                LOGIN_URL,
+                headers=headers,
+                data=payload,
+                timeout=REQUEST_TIMEOUT,
+                verify=VERIFY_SSL,
+            )
+            if resp.status_code == 200:
+                data = resp.json()
+                token = data.get("access_token")
+                if token:
+                    print("[成功] 登入成功，已取得新 Token。")
+                    return token
+                print("[失敗] 登入回應中未包含 access_token")
+            else:
+                print(f"[失敗] 登入失敗 HTTP {resp.status_code}: {resp.text}")
+        except Exception as e:
+            print(f"[錯誤] 登入過程發生異常：{e}")
+
     if refresh_token:
         print("[資訊] 正在使用 refresh_token 換發 CMoney access_token ...")
         payload = {
@@ -147,9 +180,6 @@ def get_cmoney_token() -> str:
                 token = data.get("access_token")
                 if token:
                     print("[成功] refresh_token 換發成功，已取得新 Token。")
-                    new_rt = data.get("refresh_token")
-                    if new_rt and new_rt != refresh_token:
-                        print("[警告] CMoney 回傳了新的 refresh_token，請注意可能需要更新儲存的 refresh_token。")
                     return token
                 print("[失敗] refresh_token 回應中未包含 access_token")
             else:
@@ -157,39 +187,34 @@ def get_cmoney_token() -> str:
         except Exception as e:
             print(f"[錯誤] refresh_token 換發過程發生異常：{e}")
 
-    if not account or not hashed_password:
-        return ""
-
-    print(f"[資訊] 正在登入 CMoney (帳號: {account}) ...")
-
-    payload = {
-        "grant_type": "password",
-        "account": account,
-        "hashed_password": hashed_password,
-        "client_id": "cmchipkmobile",
-        "login_method": "cellphone",
-    }
-
-    try:
-        resp = requests.post(
-            LOGIN_URL,
-            headers=headers,
-            data=payload,
-            timeout=REQUEST_TIMEOUT,
-            verify=VERIFY_SSL
-        )
-        if resp.status_code == 200:
-            data = resp.json()
-            token = data.get("access_token")
-            if token:
-                print("[成功] 登入成功，已取得新 Token。")
-                return token
-            else:
+    if account and hashed_password:
+        print(f"[資訊] 嘗試舊版雜湊登入 CMoney (帳號: {account}) ...")
+        payload = {
+            "grant_type": "password",
+            "account": account,
+            "hashed_password": hashed_password,
+            "client_id": "cmchipkmobile",
+            "login_method": login_method,
+        }
+        try:
+            resp = requests.post(
+                LOGIN_URL,
+                headers=headers,
+                data=payload,
+                timeout=REQUEST_TIMEOUT,
+                verify=VERIFY_SSL,
+            )
+            if resp.status_code == 200:
+                data = resp.json()
+                token = data.get("access_token")
+                if token:
+                    print("[成功] 登入成功，已取得新 Token。")
+                    return token
                 print("[失敗] 登入回應中未包含 access_token")
-        else:
-            print(f"[失敗] 登入失敗 HTTP {resp.status_code}: {resp.text}")
-    except Exception as e:
-        print(f"[錯誤] 登入過程發生異常：{e}")
+            else:
+                print(f"[失敗] 登入失敗 HTTP {resp.status_code}: {resp.text}")
+        except Exception as e:
+            print(f"[錯誤] 登入過程發生異常：{e}")
 
     return ""
 
