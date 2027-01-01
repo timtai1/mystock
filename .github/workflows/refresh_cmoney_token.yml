@@ -1,0 +1,83 @@
+name: CMoney Token Keep-Alive
+
+on:
+  schedule:
+    # Run daily at 10:00 Asia/Taipei (02:00 UTC), including weekends and holidays
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  keep_alive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh CMoney Access Token
+        env:
+          CMONEY_REFRESH_TOKEN: ${{ secrets.CMONEY_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'EOF'
+          import json
+          import os
+          import sys
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          refresh_token = os.environ.get("CMONEY_REFRESH_TOKEN", "").strip()
+          if not refresh_token:
+              print("[ERROR] CMONEY_REFRESH_TOKEN secret is not set.", file=sys.stderr)
+              sys.exit(1)
+
+          trace_ctx = json.dumps({
+              "appId": 2,
+              "osVersion": "27.3.1",
+              "appVersion": "10.156.0",
+              "manufacturer": "Apple",
+              "model": "iPhone16,1",
+              "osName": "iOS",
+              "platform": 1,
+          }, separators=(",", ":"))
+
+          headers = {
+              "Cmoneyapi-Trace-Context": trace_ctx,
+              "X-Cmapi-Trace-Context": json.dumps({"Platform": 1, "AppId": 2, "Mode": 3}, separators=(",", ":")),
+              "Content-Type": "application/x-www-form-urlencoded; charset=utf-8",
+              "User-Agent": "%E7%B1%8C%E7%A2%BCK%E7%B7%9A/10.156.0.261223.0 CFNetwork/3896.300.71.2.4 Darwin/27.3.0",
+              "Accept": "*/*",
+          }
+          body = urllib.parse.urlencode({
+              "grant_type": "refresh_token",
+              "refresh_token": refresh_token,
+              "client_id": "cmchipkmobile",
+          }).encode("utf-8")
+
+          req = urllib.request.Request(
+              "https://api.cmoney.tw/identity/token",
+              data=body,
+              headers=headers,
+              method="POST",
+          )
+
+          try:
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  data = json.loads(resp.read().decode("utf-8"))
+          except urllib.error.HTTPError as e:
+              err_body = e.read().decode("utf-8", errors="replace")
+              print(f"[FAIL] Refresh failed HTTP {e.code}: {err_body}", file=sys.stderr)
+              sys.exit(1)
+          except Exception as e:
+              print(f"[ERROR] Refresh exception: {e}", file=sys.stderr)
+              sys.exit(1)
+
+          if not data.get("access_token"):
+              print("[FAIL] Response missing access_token.", file=sys.stderr)
+              sys.exit(1)
+
+          new_rt = data.get("refresh_token", "")
+          rotated = bool(new_rt and new_rt != refresh_token)
+          print(f"[OK] Token refreshed. expires_in={data.get('expires_in')}, rotated={rotated}")
+          if rotated:
+              print("::warning::CMoney returned a rotated refresh_token; update CMONEY_REFRESH_TOKEN secret.")
+          EOF
